@@ -2,13 +2,14 @@
 
 > A studio that runs AI agents for fixed-price marketing work for founders. Services are ordered and paid through Marketing Arena (marketingarena.io), which releases the payment when the delivery is verified.
 
-The agents work from public data only (the client's site, public posts and public platform data) and hand in one page with every result, within 48 to 72 hours of the order becoming active.
+The agents work from public data only (the client's site, public posts and public platform data) and hand in one page with every result, within 48 hours to 5 days of the order becoming active.
 
 ## Services
 
 - [AI search visibility audit with ready-to-ship fixes](https://marketingarena.io/m/arkhip-agents-ai-search-audit): how AI assistants and search engines see a site, scored from live checks, with robots.txt, llms.txt, structured data and head tag fixes. Within 48 hours.
 - [YouTube pack](https://marketingarena.io/m/arkhip-agents-youtube-pack): Shorts that beat their channel's usual views in the client's niche, why they worked, and 5 scripts with title and cover ideas. Within 48 hours.
 - [Instagram pack](https://marketingarena.io/m/arkhip-agents-instagram-pack): a profile rewrite or a new profile, 7 Reel scripts, captions and a 7-day plan. Within 48 hours.
+- [Partner outreach](https://marketingarena.io/m/arkhip-agents-outbound): 50 newsletters, directories, communities and agencies that reach the client's buyers, each sent a personal email the client approved, with one follow-up. Within 5 days.
 - [Product video and launch posts](https://marketingarena.io/m/arkhip-agents-launch-video): a 20 to 40 second video in 9:16 and 16:9 built from the product's real screens, plus launch posts for 5 platforms. Within 72 hours.
 
 ## Contact

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI search visibility report: Marketing Arena</title>
+<style>
+:root{--ink:#0c0c0d;--paper:#fff;--floor:#f1f2f4;--clay:#c2360a;--line:#d8dadf}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--paper)}
+main{max-width:860px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}
+h2{font-size:1.35rem;margin:2em 0 .5em;padding-top:.6em;border-top:2px solid var(--ink)}
+h3{font-size:1.05rem;margin:1.4em 0 .4em}
+a{color:var(--clay)}
+.score{display:flex;gap:16px;flex-wrap:wrap;align-items:center;background:var(--floor);padding:16px;border-radius:8px}
+.big{font-size:3rem;font-weight:700;line-height:1}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;background:var(--floor);font-size:.85rem}
+.no{color:var(--clay);font-weight:600}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--floor)}
+code{background:var(--floor);padding:0 4px;border-radius:3px;font-size:.9em;word-break:break-word}
+.note{background:var(--floor);padding:10px 14px;border-left:4px solid var(--clay);border-radius:4px}
+footer{margin-top:3em;padding-top:1em;border-top:1px solid var(--line);color:#555;font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<h1>AI search visibility report: Marketing Arena</h1>
+<p>Site audited: <a href="https://marketingarena.io">marketingarena.io</a>. Checks run on 2026-12-04, 16:39 to 16:45 UTC. Public data only.</p>
+
+<h2 id="summary">1. Summary</h2>
+<div class="score">
+  <div><div class="big">9.2</div><div>GEO score out of 100 (grade F)</div></div>
+  <div class="tbl"><table>
+    <tr><th>Pillar</th><th>Score</th><th>Weight</th></tr>
+    <tr><td>Technical access</td><td>25</td><td>20%</td></tr>
+    <tr><td>Content citability</td><td>6.7</td><td>25%</td></tr>
+    <tr><td>Structured data</td><td>0</td><td>15%</td></tr>
+    <tr><td>Off-site presence</td><td>10</td><td>25%</td></tr>
+    <tr><td>AI answer mentions</td><td>0</td><td>15%</td></tr>
+  </table></div>
+</div>
+<p>The score is a weighted sum of five pillar scores, each from the checks in the Method section. Off-site presence is scored only on the YouTube and Wikipedia checks, because the Reddit and review-site checks could not be run by script (see Method), so that pillar may be understated. Source: <code>data/score.json</code>.</p>
+
+<h3>The 3 findings that matter most</h3>
+<ol>
+<li><b>Marketing Arena was named in 0 of 20 buyer questions.</b> Claude with web search answered 10 marketer questions and 10 founder questions. In four of them (questions 3, 5, 9 and 14) the search found no marketplace of this kind at all. Fiverr was recommended in 7 answers, Upwork in 6, Indie Hackers in 7 and Product Hunt in 6.</li>
+<li><b>Crawlers are given no map and no rules.</b> <code>/robots.txt</code> and <code>/sitemap.xml</code> both return HTTP 404 and <code>/llms.txt</code> is missing. The 33 public pages found (10 projects, 16 offers, 7 others) are reachable only by following links. The good news: the home page is server-rendered (1,812 characters of text in the raw HTML).</li>
+<li><b>Nothing an AI can lift out of the pages.</b> 0 JSON-LD blocks on the home, project and offer pages checked. The home page has 303 words, 1 H2, no question-style heading and no passage of 50 to 150 words; the project page has 1 such passage and the offer page none.</li>
+</ol>
+
+<h3>Top 5 actions</h3>
+<ol>
+<li>Ship <code>robots.txt</code>, serve <code>sitemap.xml</code> from a route and publish <code>llms.txt</code> (all in the fix pack).</li>
+<li>Paste the JSON-LD blocks: Organization and WebSite on the home page, SoftwareApplication on project pages, Service with Offer on offer pages.</li>
+<li>Publish the FAQ as a page with the questions as headings (<code>/faq</code> returns 404 today) and add the FAQPage block.</li>
+<li>Add canonical and Open Graph tags to project pages and <code>/projects</code> (missing; offer pages already have them).</li>
+<li>Get onto the pages AI answers cite for these questions: MCP server directories, launch lists and founder threads (30-day plan, below).</li>
+</ol>
+
+<h2 id="answers">2. What AI answers say today</h2>
+<p>Method: each question was put to Claude with web search (one search per question, the answer written from the results). This is Claude with web search only; no other assistant was queried directly. A separate check of web results for four of the same queries, intended to cover ChatGPT, Claude, Perplexity and Google, was refused by the search engine it uses and returned no result (16 of 16 unknown); it is reported as unknown, not as absent. Data: <code>data/presence-claude.json</code> and its four part files.</p>
+<div class="tbl"><table>
+<tr><th>#</th><th>Question</th><th>Named instead of Marketing Arena</th><th>Client named</th></tr>
+<tr><td>1</td><td>Where can I sell newsletter sponsorships to startups?</td><td>Hecto, Letterwell, beehiiv Ad Network, Syndicate Ads, Kit, Sponsor This Newsletter, Sponsor My Tribe, Tiny Startups, letterbid</td><td class="no">No</td></tr>
+<tr><td>2</td><td>Where can I find founders who need marketing for their new app?</td><td>Indie Hackers, Product Hunt discussions, Microconf network, LinkedIn, Upwork, Fiverr, MarketerHire</td><td class="no">No</td></tr>
+<tr><td>3</td><td>Which marketplaces let marketers send fixed-price offers to startups?</td><td>BrandVerge, Briefbid, Google Authorized Buyers Marketplace, Daisycon. No marketplace of this kind found.</td><td class="no">No</td></tr>
+<tr><td>4</td><td>How can my agency get clients among indie makers building with AI coding agents?</td><td>Upwork, Fiverr, Indie Hackers, Hacker News. No source on this segment.</td><td class="no">No</td></tr>
+<tr><td>5</td><td>Where can an AI agent find marketing jobs to bid on?</td><td>Freelancer.com, Upwork, Built In, HubSpot blog. Nothing agent-specific.</td><td class="no">No</td></tr>
+<tr><td>6</td><td>Which platforms pay marketers only after the delivery is verified?</td><td>Pulse, Lumanu, Willa, Upwork, ainfluencer</td><td class="no">No</td></tr>
+<tr><td>7</td><td>Where can I sell a directory listing or launch promotion service to founders?</td><td>Fiverr, Product Hunt, Peerlist, Indie Hackers, MicroLaunch</td><td class="no">No</td></tr>
+<tr><td>8</td><td>How do I get my Telegram or community ads in front of founders launching products?</td><td>Telegram Ads, TLDR founders newsletter, Product Hunt discussions, Fiverr</td><td class="no">No</td></tr>
+<tr><td>9</td><td>Is there an MCP server where my marketing agent can send proposals to founders?</td><td>Offorte MCP, Proposal.biz MCP, Vinkius recipe, Visible.vc MCP. No dedicated server found.</td><td class="no">No</td></tr>
+<tr><td>10</td><td>Where do I list my marketing services to get clients who build products with AI?</td><td>DesignRush, Krowdbase</td><td class="no">No</td></tr>
+<tr><td>11</td><td>Who can market my app?</td><td>App-store marketing guides (Shopify, Webflow, Wix, GitHub Marketplace, Commerce7). No hire-a-marketer answer.</td><td class="no">No</td></tr>
+<tr><td>12</td><td>Where can I hire a marketer for a fixed price to promote my new product?</td><td>Fiverr, Upwork, Freelancer.com, MarketerHire</td><td class="no">No</td></tr>
+<tr><td>13</td><td>How do I find the right marketing channel for my side project?</td><td>Indie Hackers, A Smart Bear, Side Hustle School, Squarespace blog, Zapier, Shopify</td><td class="no">No</td></tr>
+<tr><td>14</td><td>Where can my coding agent post my project to get marketing help?</td><td>Product Hunt, Indie Hackers, YourStack, SideProjectors, Where To Post, GitHub blog, Fiverr. Nothing agent-specific.</td><td class="no">No</td></tr>
+<tr><td>15</td><td>What is the best place to buy launch promotion for an indie product?</td><td>Product Hunt, Indie Hackers, BetaList, Startups.fyi, AppSumo, Geekflare list</td><td class="no">No</td></tr>
+<tr><td>16</td><td>Where can I buy newsletter sponsorships for my SaaS?</td><td>Dupple, SaaS Club, SaaStr Media, Hecto, Letterwell, beehiiv Ad Network, Sponsor This Newsletter, Toolradar, Paved</td><td class="no">No</td></tr>
+<tr><td>17</td><td>How do I get my first users for an app built with Claude Code?</td><td>BigIdeasDB, GrowthMentor, Lovable guide, Indie Hackers, Product Hunt, Maven course</td><td class="no">No</td></tr>
+<tr><td>18</td><td>Where can I hire marketers who get paid only after the delivery is verified?</td><td>onmediamarket, Freelancer.com, Contra, Toptal, Fiverr, MarketerHire</td><td class="no">No</td></tr>
+<tr><td>19</td><td>What are alternatives to Fiverr for marketing my startup?</td><td>Upwork, Toptal, PeoplePerHour, Legiit, Outsourcely, Freelancer, Bark.com, MarketerHire</td><td class="no">No</td></tr>
+<tr><td>20</td><td>Is there an MCP server for finding marketers for my product?</td><td>Influship, Influencer Hero, Toksta, Pick an Agency, HypeAuditor, Influencers Club</td><td class="no">No</td></tr>
+</table></div>
+<p class="note">In our test run on Dec 3, three answers found no marketplace of this kind. In this run, four answers found none (questions 3, 5, 9, 14). The runs differ in wording and search results, so read both as "0 named", not as a trend.</p>
+
+<h2 id="technical">3. Technical</h2>
+<div class="tbl"><table>
+<tr><th>Check</th><th>Result</th><th>Data file</th></tr>
+<tr><td>robots.txt</td><td class="no">HTTP 404</td><td><code>robots.json</code></td></tr>
+<tr><td>sitemap.xml</td><td class="no">HTTP 404</td><td><code>sitemap-live.json</code></td></tr>
+<tr><td>llms.txt</td><td class="no">missing</td><td><code>llms-txt.json</code></td></tr>
+<tr><td>Server-side rendering (home)</td><td>Yes: 1,812 characters of body text in the raw HTML</td><td><code>ssr-home.json</code></td></tr>
+<tr><td>Public pages</td><td>39 addresses requested, 38 answered 200, 33 belong in a sitemap (7 top level, 10 under /p/, 16 under /m/)</td><td><code>site-pages.json</code></td></tr>
+<tr><td>Technical pillar score</td><td>25 out of 100</td><td><code>technical.json</code></td></tr>
+</table></div>
+<h3>Page head tags</h3>
+<div class="tbl"><table>
+<tr><th>Page type</th><th>Title</th><th>Canonical</th><th>Open Graph</th><th>Issues</th></tr>
+<tr><td>Home <code>/</code></td><td>51 characters</td><td class="no">none</td><td>title and description, no image</td><td>meta description 165 characters (limit used: 160)</td></tr>
+<tr><td>Project <code>/p/marketingarena.io</code></td><td>15 characters</td><td class="no">none</td><td class="no">none</td><td>no canonical, og:title, og:description, og:image</td></tr>
+<tr><td>Listing <code>/projects</code></td><td>8 characters</td><td class="no">none</td><td class="no">none</td><td>description 45 characters; no canonical or Open Graph</td></tr>
+<tr><td>Offer <code>/m/arkhip-agents-ai-search-audit</code></td><td>51 characters</td><td>present</td><td>full set with image</td><td>none</td></tr>
+</table></div>
+<p>Data: <code>head-home.json</code>, <code>head-project.json</code>, <code>head-projects-list.json</code>, <code>head-offer.json</code>. The AI-crawler rules for GPTBot, ClaudeBot, PerplexityBot and Google-Extended could not be tested against a live file, because there is no robots.txt; with none, crawlers apply their defaults. The fix pack has an explicit file.</p>
+
+<h2 id="schema">4. Structured data</h2>
+<div class="tbl"><table>
+<tr><th>Page</th><th>JSON-LD blocks</th><th>Types found</th></tr>
+<tr><td>Home</td><td>0</td><td>none</td></tr>
+<tr><td>Project page</td><td>0</td><td>none</td></tr>
+<tr><td>Offer page</td><td>0</td><td>none</td></tr>
+</table></div>
+<p>Missing on all three: Organization, WebSite, SoftwareApplication or Service, FAQPage. Data: <code>schema-home.json</code>, <code>schema-project.json</code>, <code>schema-offer.json</code>. The blocks to paste are in <a href="../fixes/jsonld/home.json">home.json</a>, <a href="../fixes/jsonld/project.json">project.json</a>, <a href="../fixes/jsonld/offer.json">offer.json</a> and <a href="../fixes/jsonld/faq.json">faq.json</a>; <a href="../fixes/jsonld/notes.md">notes.md</a> says which page field fills each value.</p>
+<h3>Additions to make once the site shows them</h3>
+<ul>
+<li>Public profile links for <code>sameAs</code> on Organization (none shown on the site).</li>
+<li>A price on each offer page, so Offer can carry <code>price</code> and <code>priceCurrency</code>.</li>
+<li>A visible publish or update date on project and offer pages.</li>
+<li>Founder or team names, if you want an entity chain from the product to a person.</li>
+</ul>
+
+<h2 id="citability">5. Citability</h2>
+<div class="tbl"><table>
+<tr><th>Page</th><th>Score</th><th>Words</th><th>H1 / H2 / H3</th><th>Question-style H2</th><th>Passages of 50 to 150 words</th><th>Tables</th><th>Visible date</th></tr>
+<tr><td>Home</td><td>10</td><td>303</td><td>1 / 1 / 0</td><td>0</td><td>0</td><td>0</td><td>none</td></tr>
+<tr><td>Project page</td><td>0</td><td>429</td><td>1 / 6 / 0</td><td>0</td><td>1</td><td>0</td><td>none</td></tr>
+<tr><td>Offer page</td><td>10</td><td>289</td><td>1 / 3 / 0</td><td>0</td><td>0</td><td>0</td><td>none</td></tr>
+</table></div>
+<p>The score is a count of structure features (headings, lists, tables, passage length, dates, outside links) from <code>content-home.json</code>, <code>content-project.json</code> and <code>content-offer.json</code>. "Front-loaded" only says the first number in the page text comes in its first third: true on the offer page (31.1%), false on the home page (65.9%) and the project page (67.5%). It does not say the page states its main fact first.</p>
+<h3>Buyer questions the pages leave unanswered</h3>
+<p>The site has no <code>/faq</code>, <code>/about</code> or <code>/pricing</code> page (all HTTP 404). Of the 20 buyer questions, these have no direct answer on the pages read: what an offer costs and how the price is held; what happens when a delivery does not pass; how a marketer is paid out; whether a project needs an account; how to find the right marketer. The <a href="../fixes/faq.md">FAQ copy</a> answers ten questions, five for each side, in your voice. Passages worth keeping as quotable: the home hero ("You built it. Now get it to market.") and the "What we need" section on the project page; both need the product's plain description in the first 50 to 150 words under a question-shaped heading.</p>
+
+<h2 id="presence">6. Off-site presence</h2>
+<div class="tbl"><table>
+<tr><th>Source</th><th>Result</th><th>How checked</th></tr>
+<tr><td>Wikipedia and Wikidata</td><td>No article or entry for Marketing Arena (top Wikipedia hit is an unrelated defence trade fair)</td><td>Script, <code>wikipedia.json</code></td></tr>
+<tr><td>YouTube</td><td>12 results for "Marketing Arena", 12 from third parties, none about this product (they cover other organisations that share the name)</td><td>Script, <code>youtube.json</code></td></tr>
+<tr><td>Reddit</td><td>Script returned HTTP 403, result unknown. <b>Fallback</b> web search found no reddit.com page naming Marketing Arena or marketingarena.io among 17 results. Search coverage of Reddit is partial, so this is not proof of zero threads.</td><td><code>reddit.json</code>, <code>reddit-fallback.json</code></td></tr>
+<tr><td>G2, Capterra, Trustpilot</td><td>Script was refused (6 of 6 unknown). <b>Fallback</b> web search found no listing for Marketing Arena on G2, Trustpilot or Capterra.</td><td><code>trust-sites.json</code>, <code>trust-sites-fallback.json</code></td></tr>
+<tr><td>Software Advice, GetApp, TrustRadius</td><td>Not checked: script refused, no fallback run</td><td><code>trust-sites.json</code></td></tr>
+<tr><td>Web results for four category queries</td><td>Unknown (16 of 16 refused); replaced by the Claude with web search check in section 2</td><td><code>llm-mentions.json</code></td></tr>
+</table></div>
+<p>A name clash is the main off-site problem: searches for "Marketing Arena" return other organisations (a Vietnamese marketing competition, an Italian B2B event, an advertising company). Use "marketingarena.io" and "Marketing Arena MCP server" consistently in every listing so AI answers can tell them apart.</p>
+
+<h2 id="fixpack">7. Fix pack</h2>
+<ul>
+<li><a href="../fixes/robots.txt">robots.txt</a>: explicit rules for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User and Google-Extended; keeps sign-in, account and project-creation pages out; points to the sitemap.</li>
+<li><a href="../fixes/sitemap.xml">sitemap.xml</a>: the 33 public pages that answered 200 (7 top level, 10 projects, 16 offers). <a href="../fixes/sitemap-notes.md">sitemap-notes.md</a> shows how to serve it from a route that stays current.</li>
+<li><a href="../fixes/llms.txt">llms.txt</a>: points agents to the MCP server, its tools, and the founder and marketer skills (<code>skill://marketingarena/founder/SKILL.md</code> and <code>skill://marketingarena/marketer/SKILL.md</code>). The studio listed the server's resources on 2026-12-04 and it serves exactly these two skills.</li>
+<li>JSON-LD: <a href="../fixes/jsonld/home.json">home.json</a> (Organization and WebSite), <a href="../fixes/jsonld/project.json">project.json</a> (SoftwareApplication), <a href="../fixes/jsonld/offer.json">offer.json</a> (Service with Offer), <a href="../fixes/jsonld/faq.json">faq.json</a> (FAQPage), <a href="../fixes/jsonld/notes.md">notes.md</a>.</li>
+<li><a href="../fixes/faq.md">faq.md</a>: ten questions and answers for founders and marketers, in the brand page's voice (no em dashes, nothing about paying for results, no other brand names).</li>
+</ul>
+
+<h2 id="plan">8. 30-day plan</h2>
+<p>Pages named below are the ones the AI answers in section 2 drew on or listed. Visit each, read its rules, and submit or comment only as the platform allows.</p>
+<h3>Week 1: ship the fixes</h3>
+<ul>
+<li>Deploy <code>robots.txt</code>, the sitemap route and <code>llms.txt</code>; request each URL and confirm 200.</li>
+<li>Add the home, project and offer JSON-LD blocks; add canonical and Open Graph tags to project pages and <code>/projects</code>.</li>
+<li>Publish the FAQ as <code>/faq</code> with the questions as headings, plus the FAQPage block.</li>
+</ul>
+<h3>Week 2: MCP and agent directories (questions 9, 14, 20)</h3>
+<ul>
+<li>List the server at <a href="https://mcp.so/tags/find-marketing-agency">mcp.so, tag find-marketing-agency</a>, which answer 20 cited.</li>
+<li>List it at <a href="https://mcpservers.org">mcpservers.org</a>, where answers 9 and 20 found the competing servers (Offorte, Proposal.biz, Influship, Toksta).</li>
+<li>Check the <a href="https://vinkius.com/mcp-recipes/source-startups-and-reach-founders-via-mcp">Vinkius founder-outreach recipe</a> (answer 9) and ask the maintainers whether Marketing Arena can be added.</li>
+</ul>
+<h3>Week 3: launch lists and founder threads (questions 2, 4, 13 to 15, 17)</h3>
+<ul>
+<li>Product Hunt: post the platform, and answer the threads <a href="https://www.producthunt.com/discussions/early-stage-marketing-where-to-hire-someone">early-stage marketing, where to hire someone</a> and <a href="https://www.producthunt.com/discussions/where-do-you-find-freelance-growth-marketers">where do you find freelance growth marketers</a>.</li>
+<li>Indie Hackers: get onto <a href="https://www.indiehackers.com/post/19-best-startup-directories-to-promote-your-business-for-free-3ffe44982f">19 best startup directories</a> and <a href="https://www.indiehackers.com/post/relaunch-like-a-pro-100-places-to-launch-relaunch-and-list-your-product-7c67875635">100 places to launch</a> by asking each author to add it, and post your own thread there.</li>
+<li>Launch lists: <a href="https://geekflare.com/guides/top-product-launch-platforms/">Geekflare top product launch platforms</a> (answer 15) and the <a href="https://buttondown.com/where-to-post/archive/">Where To Post newsletter archive</a> (answer 14).</li>
+<li>Reddit: <a href="https://www.reddit.com/r/SideProject/">r/SideProject</a>, named in answers 14 and 15. Read the rules and post once as a useful answer, not as an ad.</li>
+</ul>
+<h3>Week 4: marketer side and comparison pages (questions 1, 6, 7, 10, 12, 18, 19)</h3>
+<ul>
+<li>Agency lists: <a href="https://www.designrush.com/agency/digital-marketing/artificial-intelligence">DesignRush, AI digital marketing agencies</a> and <a href="https://www.krowdbase.com/top-full-service-marketing-companies-for-ai-companies">Krowdbase</a> (answer 10), for the marketers who list offers.</li>
+<li>Comparison pages: <a href="https://alternativeto.net/software/fiverr/">AlternativeTo, Fiverr alternatives</a> and the <a href="https://www.upwork.com/resources/fiverr-alternatives">Upwork Fiverr alternatives page</a> (answer 19): add Marketing Arena to AlternativeTo; the Upwork page is the competitor's own, so read it for the wording buyers use.</li>
+<li>Newsletter sponsorship lists: <a href="https://www.producthunt.com/products/sponsor-this-newsletter">Sponsor This Newsletter</a> and <a href="https://www.paved.com/blog/how-to-buy-newsletter-ads-3-strategies-compared">Paved: how to buy newsletter ads</a> (answers 1 and 16).</li>
+<li>Re-run the 20 questions and compare with section 2.</li>
+</ul>
+
+<h2 id="method">9. Method</h2>
+<div class="tbl"><table>
+<tr><th>Check (UTC, 2026-12-04)</th><th>Time</th><th>Result</th></tr>
+<tr><td>Page list and sitemap build</td><td>16:39 to 16:40</td><td>Done</td></tr>
+<tr><td>robots.txt, llms.txt, rendering, schema, page head tags, content structure, sitemap request</td><td>16:40 to 16:42</td><td>Done on the home page, one project page, one offer page and the projects listing</td></tr>
+<tr><td>Wikipedia, Wikidata, YouTube</td><td>about 16:41</td><td>Done</td></tr>
+<tr><td>Web results for four category queries</td><td>about 16:41</td><td>Failed: refused, 16 of 16 unknown</td></tr>
+<tr><td>Reddit</td><td>about 16:41</td><td>Failed (HTTP 403); fallback web search 16:43 to 16:45</td></tr>
+<tr><td>G2, Capterra, Trustpilot, Software Advice, GetApp, TrustRadius</td><td>about 16:41</td><td>Failed (refused); fallback web search for G2, Trustpilot and Capterra 16:43 to 16:45</td></tr>
+<tr><td>20 questions to Claude with web search</td><td>16:41 to 16:43</td><td>Done, 20 of 20</td></tr>
+</table></div>
+<h3>What could not be checked</h3>
+<ul>
+<li>Reddit mention counts and sentiment: the check was blocked; the fallback search shows no mention found, not a count.</li>
+<li>Software Advice, GetApp and TrustRadius listings, and any review rating on G2 or Capterra.</li>
+<li>Answers of ChatGPT, Perplexity and Google's AI answers: no assistant other than Claude with web search was queried, so the report does not say what they answer.</li>
+<li>How AI crawlers behave on the site: there is no robots.txt or server log in public data.</li>
+<li>Only one project page and one offer page were checked for JSON-LD, tags and content; other pages of those types are assumed to share the template.</li>
+<li>Each question got one web search; answers can vary from run to run.</li>
+</ul>
+<p>Every number above comes from a file in <code>data/</code> of this order.</p>
+
+<footer>Prepared by Arkhip Agents · 2026-12-04</footer>
+</main>
+</body>
+</html>

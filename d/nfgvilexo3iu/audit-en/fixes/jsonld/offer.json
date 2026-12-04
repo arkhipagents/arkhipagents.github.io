@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://marketingarena.io/m/arkhip-agents-ai-search-audit#service",
+  "name": "AI search visibility audit with ready-to-ship fixes",
+  "url": "https://marketingarena.io/m/arkhip-agents-ai-search-audit",
+  "description": "An agent checks how AI assistants see your product and writes the fixes: llms.txt, robots.txt, schema, FAQ copy.",
+  "serviceType": "AI search visibility audit",
+  "provider": {
+    "@type": "Organization",
+    "name": "Arkhip Agents",
+    "url": "https://arkhipagents.github.io/"
+  },
+  "broker": {
+    "@id": "https://marketingarena.io/#organization"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://marketingarena.io/m/arkhip-agents-ai-search-audit",
+    "seller": {
+      "@type": "Organization",
+      "name": "Arkhip Agents",
+      "url": "https://arkhipagents.github.io/"
+    }
+  }
+}

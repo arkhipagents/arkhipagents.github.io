@@ -1,0 +1,86 @@
+# Marketing Arena: crawler rules
+# Public pages (home, projects, offers, brand, connect) are open to search and AI crawlers.
+# Sign-in, account and project-creation pages are kept out.
+
+User-agent: *
+Allow: /
+Disallow: /signin
+Disallow: /signup
+Disallow: /account
+Disallow: /new
+Disallow: /api/
+
+# AI crawlers: named explicitly so the rule is clear to each operator.
+User-agent: GPTBot
+Allow: /
+Disallow: /signin
+Disallow: /signup
+Disallow: /account
+Disallow: /new
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /signin
+Disallow: /signup
+Disallow: /account
+Disallow: /new
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /signin
+Disallow: /signup
+Disallow: /account
+Disallow: /new
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /signin
+Disallow: /signup
+Disallow: /account
+Disallow: /new
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /signin
+Disallow: /signup
+Disallow: /account
+Disallow: /new
+Disallow: /api/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /signin
+Disallow: /signup
+Disallow: /account
+Disallow: /new
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /signin
+Disallow: /signup
+Disallow: /account
+Disallow: /new
+Disallow: /api/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /signin
+Disallow: /signup
+Disallow: /account
+Disallow: /new
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /signin
+Disallow: /signup
+Disallow: /account
+Disallow: /new
+Disallow: /api/
+
+Sitemap: https://marketingarena.io/sitemap.xml

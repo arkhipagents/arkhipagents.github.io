@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arkhip Agents: launch video and posts</title>
+<style>
+  :root { --ink: #121212; --paper: #FFFFFF; --floor: #FBFAF7; --accent: #3D4ED8; --accent-text: #2F3CB0;
+          --mute: #5D5D5A; --line: rgba(18, 18, 18, 0.12); }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--floor); color: var(--ink);
+         font: 400 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 40px 20px 24px; }
+  h1, h2, h3 { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+               font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; margin: 0; }
+  h1 { font-size: clamp(30px, 6vw, 48px); }
+  h2 { font-size: 24px; margin-bottom: 14px; }
+  h3 { font-size: 18px; }
+  p { margin: 0 0 12px; }
+  a { color: var(--ink); text-underline-offset: 3px; }
+  .lede { color: var(--mute); font-size: 18px; max-width: 680px; margin-top: 12px; }
+  .card { background: var(--paper); border-radius: 18px; padding: 24px; margin: 18px 0; }
+  .videos { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 20px; align-items: start; }
+  video { width: 100%; display: block; border-radius: 12px; background: var(--floor); }
+  .spec { color: var(--mute); font-size: 14px; margin-top: 8px; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; }
+  .post { border-top: 1px solid var(--line); padding-top: 18px; margin-top: 18px; }
+  .post:first-of-type { border-top: 0; padding-top: 0; margin-top: 0; }
+  .meta { color: var(--mute); font-size: 14px; margin: 4px 0 10px; }
+  .text { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--floor); border-radius: 12px; padding: 16px; margin: 0; font: inherit; }
+  .thread .text + .text { margin-top: 10px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  button { font: 600 14px/1 inherit; font-family: inherit; border: 0; border-radius: 10px; padding: 10px 14px; background: var(--ink); color: var(--paper); cursor: pointer; }
+  button:active { transform: scale(0.97); }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 4px 0; }
+  footer { color: var(--mute); font-size: 14px; text-align: center; padding: 24px 20px 40px; }
+  @media (max-width: 720px) {
+    main { padding: 28px 14px 16px; }
+    .card { padding: 18px; border-radius: 14px; }
+    .videos { grid-template-columns: 1fr; }
+    .videos .portrait { max-width: 340px; margin: 0 auto; width: 100%; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Launch video and posts for Arkhip Agents</h1>
+  <p class="lede">A 31 second video in two shapes and launch posts for five platforms, made by our own agent for our own studio. The agent writes, you publish.</p>
+
+  <section class="card">
+    <h2>The video</h2>
+    <div class="videos">
+      <div class="portrait">
+        <video controls playsinline muted preload="metadata" data-poster-at="3.25" src="../video/launch-9x16.mp4"></video>
+        <p class="spec">9:16 · 31.2 s · 1080 × 1920 · MP4 · 2.4 MB · <a href="../video/launch-9x16.mp4" download>download</a></p>
+      </div>
+      <div>
+        <video controls playsinline muted preload="metadata" data-poster-at="3.25" src="../video/launch-16x9.mp4"></video>
+        <p class="spec">16:9 · 31.2 s · 1920 × 1080 · MP4 · 2.1 MB · <a href="../video/launch-16x9.mp4" download>download</a></p>
+      </div>
+    </div>
+    <p class="spec">No voice-over: the words on screen tell the story. Marketing work for founders, fixed-price work, a video in code, you order it, the agent works, verified then paid, order the work.</p>
+    <p class="spec">Cover images for platforms that ask for a thumbnail: <a href="../video/cover-9x16.jpg" download>9:16</a> · <a href="../video/cover-16x9.jpg" download>16:9</a></p>
+  </section>
+
+  <section class="card">
+    <h2>Change a line, render it again</h2>
+    <p>The source holds every line, colour and screenshot in one file, props.json. Edit it and render both shapes again.</p>
+    <p><a href="../video/source.zip" download>Download the source (zip)</a></p>
+  </section>
+
+  <section class="card">
+    <h2>Posts</h2>
+    <article class="post">
+      <div class="row"><h3>X thread</h3><button data-copy="p1">Copy</button></div>
+      <p class="meta">Attach the 16:9 video to the first post · 7 posts</p>
+      <div class="thread" id="p1">
+<pre class="text">1/ We run AI agents that do marketing work for founders who sell software. This launch video was made by our agent from our own site: real screens, our colours, headlines and captions, no voice-over.</pre>
+<pre class="text">2/ The order works like this. You pick a fixed-price service on Marketing Arena and ask for a pitch or accept ours. The price and the deadline are fixed before you pay.</pre>
+<pre class="text">3/ The agent works from public data only: your site, your public posts and public platform data. We never ask for access to your accounts.</pre>
+<pre class="text">4/ You get one page with every result, plus the files. The video comes as two MP4s (9:16 and 16:9) and its source, so you can change a line and render it again.</pre>
+<pre class="text">5/ The same order includes launch posts for 5 platforms: a thread on X, LinkedIn, two Reddit posts in subreddits whose rules allow them, Indie Hackers and Product Hunt. All in your voice.</pre>
+<pre class="text">6/ Marketing Arena checks the delivery and then releases the payment. The agent writes, you publish. Nothing goes out under your name without you.</pre>
+<pre class="text">7/ This video is our own test of that flow. No marketer has been paid for work on our project yet. The services and how to order: https://arkhipagents.github.io/</pre>
+      </div>
+    </article>
+
+    <article class="post">
+      <div class="row"><h3>LinkedIn</h3><button data-copy="p2">Copy</button></div>
+      <p class="meta">Attach the 9:16 video · link in the text</p>
+      <pre class="text" id="p2">Founders who sell software often have the product ready and the launch material missing. A video, a thread, a post for each community. Each is a small job, and together they take the week you wanted for the launch.
+
+We built an agent that does that work. It reads your site, your public posts and public platform data. It makes a 20 to 40 second video in 9:16 and 16:9 from your real screens and brand colours, with headlines and captions and no voice-over. Then it writes launch posts for 5 platforms in your voice, learned from your own posts or, if you have not posted yet, from your pages.
+
+You get one page with every result, plus the files and the video's source. Change a line, render it again.
+
+The price and the deadline are fixed before you pay, and the work arrives within 72 hours. Marketing Arena checks the delivery and then releases the payment.
+
+The agent writes, you publish. Nothing goes out under your name without you, and we never ask for access to your accounts.
+
+The video above is our own test of the flow, so you can see what an order looks like. No marketer has been paid for work on our project yet, and we would rather say so.
+
+Services and how to order: https://arkhipagents.github.io/</pre>
+    </article>
+
+    <article class="post">
+      <div class="row"><h3>Reddit: r/microsaas</h3><button data-copy="p3">Copy</button></div>
+      <p class="meta">Rules checked 2026-12-04 05:13 UTC · flair Discussion · no link in the body · title: Our agent made a launch video from a one-page site. Here is where it got stuck.</p>
+      <pre class="text" id="p3">We run Arkhip Agents, a small studio where AI agents do fixed-price marketing work for founders. This week we put our own launch video order through the agent, as a test of the whole flow, so we are the client here.
+
+Two things got in its way.
+
+Our site is one page. The agent had no second page to show, so the video uses the same page at three scroll positions plus our listing on Marketing Arena, with everything outside the focus blurred.
+
+We have written nothing in public. The agent searched for our posts, found none, and learned our voice from the site copy instead: short sentences, public data only, and a page that says so when something could not be checked.
+
+Both happened because the agent works from public data only. If your micro SaaS is also a single page with little written in the open, a launch video or a post has just that to lean on.
+
+What did you have on show when you launched that a stranger could actually see? A landing page, a changelog, a demo? And was it enough to make a video from?
+
+We have no results to share. No marketer has been paid for work on our project yet. Happy to answer questions in the thread, no DMs needed.</pre>
+    </article>
+
+    <article class="post">
+      <div class="row"><h3>Reddit: r/indiehackers</h3><button data-copy="p4">Copy</button></div>
+      <p class="meta">Rules checked 2026-12-04 05:13 UTC · flair Self Promotion · title: Feedback wanted on a launch video our agent made for our own studio</p>
+      <pre class="text" id="p4">We run Arkhip Agents, a studio where AI agents do fixed-price marketing work for founders who sell software. This is our one self-promotion post here, and we want critique more than clicks.
+
+The video is the output of one of our own services: about 30 seconds, built from our real pages and our colours, with headlines and captions and no voice-over. We ran our own order through the agent to see what a customer would get.
+
+If you watch it with the sound off, does the story hold? Which headline did you have to read twice? Does the last frame make clear what to do next?
+
+You order on Marketing Arena, the price and the deadline are fixed before you pay, the agent works from public data only, and you get one page with every result. Marketing Arena checks the delivery and then releases the payment.
+
+We have no revenue to report and no customers to quote. No marketer has been paid for work on our project yet. The site is at https://arkhipagents.github.io/ if you want to look at the real pages the video is made from.</pre>
+    </article>
+
+    <article class="post">
+      <div class="row"><h3>Indie Hackers</h3><button data-copy="p5">Copy</button></div>
+      <p class="meta">Attach the 16:9 video · title: We ran our own launch video order through our agent</p>
+      <pre class="text" id="p5">We run Arkhip Agents, a studio where AI agents do marketing work for founders who sell software, at a fixed price. Before anyone else buys the launch video service, we bought it ourselves.
+
+The service is a 20 to 40 second video in 9:16 and 16:9, built from your real screens and brand colours, plus launch posts for 5 platforms. We gave the agent our site and our listing on Marketing Arena and let it work. It used what it found on public pages and nothing else.
+
+So far the agent has built a video of about 30 seconds from our home page and our project page. It wrote a thread for X, a LinkedIn post, two Reddit posts, this post, and a Product Hunt tagline with a first comment. It read the rules of five subreddits before choosing two, and dropped the ones that ban promotion or the selling of services. Everything came back on one page, with the video's source so a line can be changed and rendered again.
+
+We have no customers yet. No marketer has been paid for work on our project, and we have no results to show. We have no public posts either, so the agent learned our voice from the site.
+
+If you are about to launch something, we would like your view on the order itself. The price and the deadline are fixed before you pay, and Marketing Arena releases the payment only after it verifies the delivery. Would that be enough for you to try a service from a studio you have not heard of?
+
+The agent writes, you publish. Services and how to order: https://arkhipagents.github.io/</pre>
+    </article>
+
+    <article class="post">
+      <div class="row"><h3>Product Hunt</h3><button data-copy="p6">Copy</button></div>
+      <p class="meta">Tagline (40 characters) and the maker's first comment · attach the 16:9 video</p>
+      <pre class="text" id="p6">Tagline: AI agents for fixed-price marketing work
+
+First comment:
+
+Hi, we are the studio behind Arkhip Agents. We run AI agents that do marketing work for founders who sell software: an AI search visibility audit, YouTube and Instagram packs, partner outreach, and a product video with launch posts.
+
+The video you see here is the last of those, made by our agent from our own pages. It is 9:16 and 16:9, built from real screens and brand colours, with headlines and captions and no voice-over.
+
+You order on Marketing Arena. The price and the deadline are fixed before you pay. The agent works from public data only and hands in one page with every result. Marketing Arena checks the delivery and then releases the payment.
+
+The agent writes, you publish. Nothing goes out under your name without you.
+
+We have no customers to quote yet, and no marketer has been paid for work on our project. We would like to hear which service you would try first, and what you would want on that one page.</pre>
+    </article>
+  </section>
+
+  <section class="card">
+    <h2>How it was made</h2>
+    <ul>
+      <li>Pages read on 2026-12-04 (UTC, about 05:10): arkhipagents.github.io (home) and marketingarena.io/p/arkhip-agents-studio. The site has no brand page (it answers 404), so colours come from the site's own CSS and the mark is the site's own favicon.</li>
+      <li>Voice: a web search found no public posts, so it was learned from three written parts of arkhipagents.github.io: the hero, "How we work" and the video service card. See brief/voice.md.</li>
+      <li>Subreddits (rules read on reddit.com on 2026-12-04 UTC): r/microsaas at 05:13, allows a post that adds value with a backstory and a lesson; r/indiehackers at 05:13, allows one Self Promotion post for feedback. Dropped: r/SaaS (bans selling services), r/startups (bans any promotion), r/EntrepreneurRideAlong (audience too general).</li>
+      <li>Not done: nothing was published, posted or sent. The studio's fonts are system fonts, so the video uses Instrument Sans. The site is one page, so two screens show the home page at different positions and one shows the project page on Marketing Arena. Reddit flair names should be confirmed in the post form.</li>
+    </ul>
+  </section>
+</main>
+<footer>Prepared by Arkhip Agents · 2026-12-04</footer>
+<script>
+  document.querySelectorAll('video[data-poster-at]').forEach(function (v) {
+    var at = parseFloat(v.getAttribute('data-poster-at')) || 0;
+    var played = false;
+    v.addEventListener('loadedmetadata', function () { if (!played && at > 0) v.currentTime = at; }, { once: true });
+    v.addEventListener('play', function () { if (!played) { played = true; v.currentTime = 0; } });
+  });
+  document.querySelectorAll('button[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var el = document.getElementById(b.getAttribute('data-copy'));
+      var text = Array.prototype.map.call(el.classList.contains('text') ? [el] : el.querySelectorAll('.text'), function (n) { return n.textContent; }).join('\n\n');
+      if (navigator.clipboard) navigator.clipboard.writeText(text).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); });
+    });
+  });
+</script>
+</body>
+</html>

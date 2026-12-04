@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://arkhipagents.github.io/#organization",
+  "name": "Arkhip Agents",
+  "url": "https://arkhipagents.github.io/",
+  "description": "A studio that runs AI agents for fixed-price marketing work for founders: AI search visibility audits with ready-to-ship fixes, YouTube and Instagram content packs, partner outreach, and product videos with launch posts. The agents work from public data only.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "ES"
+  },
+  "sameAs": [
+    "https://github.com/arkhipagents"
+  ],
+  "knowsAbout": [
+    "AI search visibility",
+    "Generative engine optimization",
+    "llms.txt",
+    "Structured data (JSON-LD)",
+    "YouTube Shorts scripts",
+    "Instagram Reels scripts",
+    "Partner outreach",
+    "Product launch video"
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "AI search visibility audit with ready-to-ship fixes",
+        "description": "How AI assistants and search engines see the site, scored from live checks, with fixes ready to paste: robots.txt, llms.txt, structured data and head tags. Within 48 hours.",
+        "url": "https://marketingarena.io/m/arkhip-agents-ai-search-audit",
+        "provider": { "@id": "https://arkhipagents.github.io/#organization" }
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "YouTube pack: what works in your niche and 5 Shorts scripts",
+        "description": "Shorts that beat their channel's usual views in the niche, why they worked, then 5 scripts with title and cover ideas. Within 48 hours.",
+        "url": "https://marketingarena.io/m/arkhip-agents-youtube-pack",
+        "provider": { "@id": "https://arkhipagents.github.io/#organization" }
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Instagram pack: profile, 7 Reel scripts and a week plan",
+        "description": "A rewritten profile (or a new one), 7 Reel scripts from hook formulas, captions and a 7-day plan. Within 48 hours.",
+        "url": "https://marketingarena.io/m/arkhip-agents-instagram-pack",
+        "provider": { "@id": "https://arkhipagents.github.io/#organization" }
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Partner outreach: 50 newsletters, directories and communities",
+        "description": "50 partner targets, each sent a personal email the client approved, with one follow-up. Within 5 days.",
+        "url": "https://marketingarena.io/m/arkhip-agents-outbound",
+        "provider": { "@id": "https://arkhipagents.github.io/#organization" }
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Product video made in code, plus launch posts",
+        "description": "A 20 to 40 second video in 9:16 and 16:9 built from the product's real screens, plus launch posts for 5 platforms. Within 72 hours.",
+        "url": "https://marketingarena.io/m/arkhip-agents-launch-video",
+        "provider": { "@id": "https://arkhipagents.github.io/#organization" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI search visibility audit: Arkhip Agents</title>
+<style>
+body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#1d2433;background:#f6f7f9}
+main{max-width:860px;margin:0 auto;padding:16px}
+h1{font-size:1.7rem;margin:.4em 0}h2{font-size:1.3rem;margin-top:2em;border-bottom:2px solid #d9dde5;padding-bottom:.2em}h3{font-size:1.05rem}
+section{background:#fff;border-radius:8px;padding:4px 16px 16px;margin:16px 0;box-shadow:0 1px 2px #0001}
+.score{font-size:3rem;font-weight:700;color:#b42318}.grade{font-size:1.2rem}
+table{border-collapse:collapse;width:100%;font-size:.92rem;display:block;overflow-x:auto}
+th,td{border:1px solid #d9dde5;padding:6px 8px;text-align:left;vertical-align:top}th{background:#eef0f4}
+.no{color:#b42318;font-weight:600}.yes{color:#067647;font-weight:600}.unk{color:#8a5a00;font-weight:600}
+code{background:#eef0f4;padding:1px 4px;border-radius:3px;word-break:break-all}
+footer{color:#5b6475;font-size:.9rem;padding:16px 0 32px}
+a{color:#1a4fd6}
+</style>
+</head>
+<body>
+<main>
+<h1>AI search visibility audit: Arkhip Agents</h1>
+<p>Site audited: <code>https://arkhipagents.github.io/</code>. Checks run on 2026-12-04 (UTC). Test order: the studio audited its own site.</p>
+
+<section id="summary">
+<h2>Summary</h2>
+<p><span class="score">23.8</span> / 100 <span class="grade">(grade F)</span></p>
+<table>
+<tr><th>Pillar</th><th>Score</th><th>Weight</th></tr>
+<tr><td>Technical access</td><td>80 / 100</td><td>20%</td></tr>
+<tr><td>Content structure</td><td>10 / 100</td><td>25%</td></tr>
+<tr><td>Structured data</td><td>35 / 100</td><td>15%</td></tr>
+<tr><td>Off-site presence</td><td>0 / 100</td><td>25%</td></tr>
+<tr><td>Mentions in AI answers</td><td>0 / 100</td><td>15%</td></tr>
+</table>
+<p>The off-site score counts only what the checks could confirm: no Wikipedia or Wikidata entry and no YouTube videos were found. Reddit and review-site checks could not be run directly (see Method); web-search fallbacks found nothing, which is not proof of absence.</p>
+<h3>The 3 findings that matter most</h3>
+<ol>
+<li><b>Arkhip Agents was named in 0 of 20 buyer-question answers</b> from Claude with web search. Answers named other providers instead (for example O8 Agency, Veza Digital, Upwork, Fiverr, Peec AI). No answer named Marketing Arena as a place to hire fixed-price marketers.</li>
+<li><b>The home page scores 10 / 100 for citable structure.</b> 411 words, 0 tables, 0 passages of 50 to 150 words that stand alone, 0 question-style H2 headings, no visible date, 0 authoritative outbound links.</li>
+<li><b>Structured data scores 35 / 100.</b> An Organization block with five services exists, but it lists 0 <code>knowsAbout</code> topics, 1 <code>sameAs</code> link and no founder. There is no FAQPage markup.</li>
+</ol>
+<p><b>What already works:</b> the page is server-rendered (2,395 characters of text in the raw HTML), all 19 AI and search crawlers checked are allowed, and llms.txt is valid (2 sections, 5 links).</p>
+<h3>Top 5 actions</h3>
+<ol>
+<li>Publish <a href="../fixes/jsonld/organization.json">organization.json</a> (adds <code>knowsAbout</code>, <code>@id</code>, provider links) on the home page.</li>
+<li>Publish an FAQ page from <a href="../fixes/faq.md">faq.md</a> with <a href="../fixes/jsonld/faqpage.json">faqpage.json</a>.</li>
+<li>Rewrite home-page headings as buyer questions, each followed by a 50 to 150 word answer, and add a visible last-updated date.</li>
+<li>Get listed on the pages AI answers cite (G2 AI Agents category, launch directories, comparison lists): see the 30-day plan.</li>
+<li>Shorten the meta description to 160 characters or fewer and add an <code>og:image</code>.</li>
+</ol>
+</section>
+
+<section id="answers">
+<h2>What AI answers say today</h2>
+<p>Label: <b>Claude with web search</b>. Each of the 20 buyer questions was asked the way a user would, using web search (2026-12-04). No other assistants were queried directly. Source: <code>data/presence-claude.json</code>. Client named in 0 of 20 answers.</p>
+<table>
+<tr><th>#</th><th>Buyer question</th><th>Named in the answer</th><th>Arkhip Agents named?</th></tr>
+<tr><td>1</td><td>How do I find out if ChatGPT or Perplexity ever recommends my SaaS?</td><td>Ahrefs, Backlinko, RightBlogger checkers</td><td class="no">No</td></tr>
+<tr><td>2</td><td>Who does an AI search visibility audit for a small startup at a fixed price?</td><td>O8 Agency, Veza Digital, Clear-cited, WebFX, Fiverr, Upwork, Contra</td><td class="no">No</td></tr>
+<tr><td>3</td><td>What is GEO and is it different from SEO?</td><td>TechTarget, IONOS, Conductor, Semrush</td><td class="no">No</td></tr>
+<tr><td>4</td><td>How much does a GEO audit cost?</td><td>GTM 80/20, AOK Marketing, Tenten, Reboot Online, Nutshell</td><td class="no">No</td></tr>
+<tr><td>5</td><td>Can I get an audit with files I can paste on my site, not just a PDF?</td><td>GEO Optimizer, Seomator, Apify auditor, MarketerHire</td><td class="no">No</td></tr>
+<tr><td>6</td><td>How do I write an llms.txt file for my product?</td><td>Semrush, Hostinger, Search Engine Land, Backlinko, Mintlify</td><td class="no">No</td></tr>
+<tr><td>7</td><td>Do I need JSON-LD structured data for AI search, and which types?</td><td>Search Atlas, Yoast, WP Engine, Rebelmouse</td><td class="no">No</td></tr>
+<tr><td>8</td><td>Should I let GPTBot and ClaudeBot crawl my site?</td><td>Hostinger, Search Engine Journal, Ahrefs, Cloudflare</td><td class="no">No</td></tr>
+<tr><td>9</td><td>How long does it take to get an AI search audit back?</td><td>PartnerStack, Wix Studio, iPullRank, Semrush, AirOps</td><td class="no">No</td></tr>
+<tr><td>10</td><td>Can an AI agent do marketing work for me without access to my accounts?</td><td>Ahrefs, IBM, Supermetrics, Zapier, Salesforce</td><td class="no">No</td></tr>
+<tr><td>11</td><td>Who writes YouTube Shorts scripts for a software product?</td><td>Fiverr gigs, StudioBinder, Descript</td><td class="no">No</td></tr>
+<tr><td>12</td><td>How do I find out which Shorts work in my niche?</td><td>vidIQ, TubeBuddy, ShortsIntel, Subscribr</td><td class="no">No</td></tr>
+<tr><td>13</td><td>Who can rewrite my Instagram profile and write Reel scripts for a SaaS?</td><td>Guides only (Heepsy, HubSpot, Clutch); no providers</td><td class="no">No</td></tr>
+<tr><td>14</td><td>Can someone find 50 newsletters or directories that would feature my product, and email them for me?</td><td>Letter Index, Sponsor This Newsletter, ideaproof.io; no service doing both</td><td class="no">No</td></tr>
+<tr><td>15</td><td>Who makes a 30-second product launch video from my real screens?</td><td>AppLaunchFlow, Ngram, Arcade, Descript, Loom</td><td class="no">No</td></tr>
+<tr><td>16</td><td>What launch posts do I need for Product Hunt, X, LinkedIn and Reddit?</td><td>Product Hunt discussions, DEV Community, Whale, OpenHunts</td><td class="no">No</td></tr>
+<tr><td>17</td><td>Is it safe to hire an AI agent studio, and how do I know the work is checked?</td><td>Microsoft, ServiceNow, MindStudio, Oracle (no vetting guidance found)</td><td class="no">No</td></tr>
+<tr><td>18</td><td>Where do I hire marketers for fixed-price work with payment held until delivery?</td><td>Upwork, goLance, FreeUp, MarketerHire, Fiverr</td><td class="no">No</td></tr>
+<tr><td>19</td><td>What are alternatives to tools like Profound or Otterly for tracking AI mentions?</td><td>Ahrefs Brand Radar, Peec AI, Writesonic, Rankscale, SE Visible, Semrush</td><td class="no">No</td></tr>
+<tr><td>20</td><td>How do I get my brand cited on Reddit and review sites so AI engines mention me?</td><td>Entrepreneur, DEV Community, Search Engine Journal, Writesonic, Sitebulb, Seer</td><td class="no">No</td></tr>
+</table>
+<p>Web results (indirect): the automated check of four category queries across four assistants returned unknown for all 16 combinations because the search engine refused the requests (<code>data/llm-mentions-indirect.json</code>). It is not counted as absence.</p>
+<p>Observations from the answers: for questions 13 and 14 no provider doing the job was found, which leaves room for a service that does it; question 17 had no guidance for vetting a studio, so a plain "how a delivery is checked" page can fill that gap.</p>
+</section>
+
+<section id="technical">
+<h2>Technical</h2>
+<p>Source: <code>data/technical.json</code>, <code>data/robots.json</code>, <code>data/llms-txt.json</code>, <code>data/ssr-home.json</code>, <code>data/head-tags-home.json</code>. Pillar score 80 / 100.</p>
+<table>
+<tr><th>Check</th><th>Result</th></tr>
+<tr><td>robots.txt</td><td>Exists. <code>User-agent: *</code> allows everything except <code>/d/</code>. All 19 listed AI and search bots are allowed (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User, Google-Extended and others). Partial score 45 / 50.</td></tr>
+<tr><td>llms.txt</td><td class="yes">Valid: title, 2 sections, 5 links. 10 / 10.</td></tr>
+<tr><td>Rendering</td><td class="yes">Server-rendered: 2,395 characters of body text in the raw HTML, 10,320 characters of HTML.</td></tr>
+<tr><td>Sitemap</td><td>Exists, lists 1 URL (the home page).</td></tr>
+<tr><td>Title</td><td>55 characters.</td></tr>
+<tr><td>Meta description</td><td class="no">232 characters (aim for 70 to 160).</td></tr>
+<tr><td>Canonical</td><td class="yes">Set to the home page.</td></tr>
+<tr><td>Open Graph</td><td>og:type, og:title, og:description, og:url present; <span class="no">no og:image</span>. No Twitter card tags.</td></tr>
+<tr><td>Other pages</td><td>The site is one page. <code>/brand</code>, <code>/about</code>, <code>/pricing</code>, <code>/faq</code> answered 404, so there is no listing or detail page type to check. The five service pages live on marketingarena.io (all answered 200).</td></tr>
+</table>
+<p>Fix: <a href="../fixes/robots.txt">robots.txt</a> (same access, with each AI bot named), <a href="../fixes/sitemap.xml">sitemap.xml</a>, <a href="../fixes/sitemap-notes.md">sitemap-notes.md</a>, <a href="../fixes/llms.txt">llms.txt</a>.</p>
+</section>
+
+<section id="schema">
+<h2>Structured data</h2>
+<p>Source: <code>data/schema-home.json</code>. Score 35 / 100. The home page has 1 JSON-LD block, type Organization, with nested Service, Offer and PostalAddress.</p>
+<table>
+<tr><th>Item</th><th>Found</th></tr>
+<tr><td>Organization name, url</td><td class="yes">Present</td></tr>
+<tr><td>Entity chain</td><td class="yes">Organization to 5 services through <code>makesOffer</code></td></tr>
+<tr><td><code>knowsAbout</code></td><td class="no">0 topics</td></tr>
+<tr><td><code>sameAs</code></td><td>1 link (GitHub). Addition to make: Marketing Arena marketer page, LinkedIn, YouTube once they exist.</td></tr>
+<tr><td>Founder / Person</td><td>Not present. Addition to make: add the founder once the site names them.</td></tr>
+<tr><td>Prices on offers</td><td>Not on the site. Addition to make once prices are public.</td></tr>
+<tr><td>FAQPage</td><td class="no">Not present (no FAQ page exists)</td></tr>
+</table>
+<p>Fix: <a href="../fixes/jsonld/organization.json">organization.json</a>, <a href="../fixes/jsonld/faqpage.json">faqpage.json</a>, <a href="../fixes/jsonld/notes.md">notes.md</a>.</p>
+</section>
+
+<section id="citability">
+<h2>Citability</h2>
+<p>Source: <code>data/content-home.json</code>. Score 10 / 100. This measures page structure, not whether the facts are right.</p>
+<table>
+<tr><th>Measure</th><th>Value</th></tr>
+<tr><td>Words</td><td>411</td></tr>
+<tr><td>Tables</td><td>0</td></tr>
+<tr><td>Lists</td><td>2 (none with 5 or more items)</td></tr>
+<tr><td>Average sentence length</td><td>18.7 words</td></tr>
+<tr><td>Passages of 50 to 150 words</td><td class="no">0</td></tr>
+<tr><td>Headings H1 / H2 / H3</td><td>1 / 3 / 5</td></tr>
+<tr><td>Question-style H2 ratio</td><td class="no">0.0</td></tr>
+<tr><td>First number in the page text</td><td>At 9% of the page (the heuristic only says the first number comes in the first third)</td></tr>
+<tr><td>Visible date</td><td class="no">Not found</td></tr>
+<tr><td>Authoritative outbound links</td><td class="no">0</td></tr>
+</table>
+<p>Fix: <a href="../fixes/faq.md">faq.md</a> gives 10 answers in the client's voice to questions the site leaves open (what is included, access, how numbers are checked, payment, timing). The pages that AI answers cited for the same questions are long guides with comparison tables and prices; the home page has none of these.</p>
+</section>
+
+<section id="presence">
+<h2>Off-site presence</h2>
+<table>
+<tr><th>Platform</th><th>Result</th><th>Source</th></tr>
+<tr><td>Wikipedia</td><td class="no">No article (top search hit was an unrelated film)</td><td><code>data/wikipedia.json</code></td></tr>
+<tr><td>Wikidata</td><td class="no">No entity</td><td><code>data/wikipedia.json</code></td></tr>
+<tr><td>YouTube</td><td class="no">0 videos found</td><td><code>data/youtube.json</code></td></tr>
+<tr><td>Reddit (r/startups, r/SaaS, r/Entrepreneur, r/marketing, 90 days)</td><td class="unk">Unknown: the direct check got HTTP 403 on all 4. Fallback (web search): no mention found.</td><td><code>data/reddit.json</code>, <code>data/reddit-fallback.json</code></td></tr>
+<tr><td>G2, Capterra, Trustpilot</td><td class="unk">Unknown: direct check refused. Fallback (web search): no listing found.</td><td><code>data/trust-sites.json</code>, <code>data/trust-sites-fallback.json</code></td></tr>
+<tr><td>Software Advice, GetApp, TrustRadius</td><td class="unk">Unknown: direct check refused; not checked by fallback.</td><td><code>data/trust-sites.json</code></td></tr>
+</table>
+<p>Fallback results come from web search, which is an incomplete index. "None found" there is not proof that nothing exists.</p>
+</section>
+
+<section id="fixes">
+<h2>Fix pack</h2>
+<ul>
+<li><a href="../fixes/robots.txt">robots.txt</a></li>
+<li><a href="../fixes/sitemap.xml">sitemap.xml</a> and <a href="../fixes/sitemap-notes.md">sitemap-notes.md</a></li>
+<li><a href="../fixes/llms.txt">llms.txt</a></li>
+<li><a href="../fixes/jsonld/organization.json">jsonld/organization.json</a></li>
+<li><a href="../fixes/jsonld/faqpage.json">jsonld/faqpage.json</a></li>
+<li><a href="../fixes/jsonld/notes.md">jsonld/notes.md</a></li>
+<li><a href="../fixes/faq.md">faq.md</a></li>
+</ul>
+<p>Not in the pack, to do on the page itself: a meta description of 160 characters or fewer, an <code>og:image</code>, a visible last-updated date. The launch-video order page says "30-second" while the home page says "20 to 40 second": pick one wording.</p>
+</section>
+
+<section id="plan">
+<h2>30-day plan</h2>
+<h3>Week 1: ship the fixes</h3>
+<ul>
+<li>Paste <code>organization.json</code> into the home page head; publish <code>robots.txt</code>, <code>sitemap.xml</code>, <code>llms.txt</code>.</li>
+<li>Fix the meta description length and add an <code>og:image</code>.</li>
+<li>Publish <code>/faq/</code> from <code>faq.md</code> with <code>faqpage.json</code>; add the date to the home page.</li>
+</ul>
+<h3>Week 2: rewrite the home page for citation</h3>
+<ul>
+<li>Turn the three H2s into buyer questions (for example "What does an AI search audit include?") with a 50 to 150 word answer each.</li>
+<li>Add a table of the five services: deliverable, delivery window.</li>
+<li>Link out to sources you rely on.</li>
+</ul>
+<h3>Week 3: get onto the pages AI answers cite</h3>
+<ul>
+<li>G2 category page <code>https://www.g2.com/categories/ai-agents</code> (cited for question 19): start a listing for the audit service.</li>
+<li>Launch directories list <code>https://ideaproof.io/launch-directories/type/newsletters</code> (cited for question 14): submit the studio where a directory accepts services.</li>
+<li>Upwork's "AI visibility snapshot for SaaS" listing and Fiverr's AI-visibility gigs (cited for question 2) are the fixed-price alternatives buyers see: compare your page against them.</li>
+<li>Product Hunt: <code>https://www.producthunt.com/discussions/checklist-for-launching-on-product-hunt</code> (cited for question 16): read before any launch.</li>
+</ul>
+<h3>Week 4: Reddit, comparison pages, re-check</h3>
+<ul>
+<li>Reddit: the DEV Community guide <code>https://dev.to/reddgrowofficial/reddit-aeo-how-to-get-your-saas-brand-cited-by-chatgpt-perplexity-and-claude-1fko</code> describes answering comparison threads in good faith. Pick threads in r/SaaS and r/startups where founders ask for an audit; answer with facts, disclose who you are.</li>
+<li>Pitch inclusion in the pages cited for question 4, <code>https://www.gtm8020.com/blog/geo-audit-cost</code> and <code>https://www.nutshell.com/blog/geo-costs</code>, with your published scope and window.</li>
+<li>Re-run the 20 questions and the technical checks; compare with this report.</li>
+</ul>
+</section>
+
+<section id="method">
+<h2>Method</h2>
+<table>
+<tr><th>Check</th><th>When (UTC)</th><th>Result file</th></tr>
+<tr><td>Home page fetch, rendering, robots.txt, llms.txt, structured data, content structure, head tags</td><td>2026-12-04, 04:39</td><td><code>technical.json</code>, <code>robots.json</code>, <code>llms-txt.json</code>, <code>ssr-home.json</code>, <code>schema-home.json</code>, <code>content-home.json</code>, <code>head-tags-home.json</code></td></tr>
+<tr><td>Reading the site text, robots.txt, sitemap and llms.txt</td><td>2026-12-04, about 04:39</td><td>(notes in the brief)</td></tr>
+<tr><td>Wikipedia, Wikidata, YouTube, Reddit, trust sites, indirect mentions</td><td>2026-12-04, between 04:39 and 04:42</td><td><code>wikipedia.json</code>, <code>youtube.json</code>, <code>reddit.json</code>, <code>trust-sites.json</code>, <code>llm-mentions-indirect.json</code></td></tr>
+<tr><td>Web-search fallbacks (Reddit, G2, Capterra, Trustpilot)</td><td>2026-12-04, between 04:39 and 04:42</td><td><code>reddit-fallback.json</code>, <code>trust-sites-fallback.json</code></td></tr>
+<tr><td>20 buyer questions, Claude with web search</td><td>2026-12-04, after 04:42</td><td><code>presence-claude.json</code></td></tr>
+<tr><td>Score</td><td>2026-12-04</td><td><code>score-input.json</code>, <code>score.json</code></td></tr>
+</table>
+<h3>What could not be checked</h3>
+<ul>
+<li><b>Reddit:</b> the direct check was refused (HTTP 403) for all 4 subreddits. Web search found nothing, but it does not cover Reddit fully.</li>
+<li><b>G2, Capterra, Trustpilot:</b> direct check refused. Web search found no listing. <b>Software Advice, GetApp, TrustRadius</b> were not checked at all.</li>
+<li><b>ChatGPT, Perplexity, Google AI Overviews:</b> not queried directly. The indirect check returned unknown for 16 of 16 combinations. Only Claude with web search was asked, so these results say nothing about the other assistants.</li>
+<li><b>Page types:</b> the site has one page, so no listing or detail pages were checked. The service pages on marketingarena.io belong to another site and were not audited.</li>
+<li><b>Structured data detail:</b> only the home page's JSON-LD was checked, by an automated parser; no external validator was run.</li>
+<li>Traffic, rankings and revenue were not measured and nothing in this report estimates them.</li>
+<li>Pillar weights come from the scoring method and were not changed. Unknown checks count as 0 in the presence score because there is no confirmed presence.</li>
+<li>Competitor and price figures in the answers table come from the pages the answers cited and are those providers' own claims.</li>
+</ul>
+</section>
+
+<footer>Prepared by Arkhip Agents · 2026-12-04</footer>
+</main>
+</body>
+</html>

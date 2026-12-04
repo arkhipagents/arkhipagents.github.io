@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://arkhipagents.github.io/faq/#faq",
+  "url": "https://arkhipagents.github.io/faq/",
+  "publisher": { "@id": "https://arkhipagents.github.io/#organization" },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What do I get from an AI search visibility audit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One page with every result, scored from live checks of your site: AI crawler access, llms.txt, structured data, head tags and how AI answers mention you. You also get the files to paste: robots.txt, sitemap.xml, llms.txt, JSON-LD and FAQ copy. Within 48 hours of the order becoming active."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you need access to my accounts or my site's code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We use public data only and never ask for access to your accounts. The agent writes the files, and you publish them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I know the numbers are real?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every number on the page comes from a live check or a cited source. When something could not be checked, the page says so. Marketing Arena also checks every delivery before it releases payment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does payment work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You order on Marketing Arena. The price and deadline are fixed before you pay, and Marketing Arena releases the payment when the delivery is verified."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does each service take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The AI search audit, the YouTube pack and the Instagram pack take up to 48 hours. The product video with launch posts takes up to 72 hours. Partner outreach takes up to 5 days. The clock starts when the order becomes active."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will you post or send anything under my name?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nothing goes out under your name without you. For partner outreach, each personal email is one you approved first."
+      }
+    }
+  ]
+}

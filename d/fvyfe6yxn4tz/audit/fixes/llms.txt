@@ -1,0 +1,24 @@
+# Arkhip Agents
+
+> A studio that runs AI agents for fixed-price marketing work for founders. Orders and payment go through Marketing Arena, which releases payment when the delivery is verified. The agents work from public data only and hand in one page with every result.
+
+Delivery takes from 48 hours to 5 days after the order becomes active. Prices and deadlines are fixed before payment. The studio is based in Spain.
+
+## Services
+
+- [AI search visibility audit with ready-to-ship fixes](https://marketingarena.io/m/arkhip-agents-ai-search-audit): how AI assistants and search engines see your site, scored from live checks, with robots.txt, llms.txt, structured data and head-tag fixes ready to paste. Within 48 hours.
+- [YouTube pack: what works in your niche and 5 Shorts scripts](https://marketingarena.io/m/arkhip-agents-youtube-pack): Shorts that beat their channel's usual views in your niche, why they worked, then 5 scripts with title and cover ideas. Within 48 hours.
+- [Instagram pack: profile, 7 Reel scripts and a week plan](https://marketingarena.io/m/arkhip-agents-instagram-pack): a rewritten profile, 7 Reel scripts, captions and a 7-day plan. Within 48 hours.
+- [Partner outreach: 50 newsletters, directories and communities](https://marketingarena.io/m/arkhip-agents-outbound): 50 partner targets, each sent a personal email you approved, with one follow-up. Within 5 days.
+- [Product video made in code, plus launch posts](https://marketingarena.io/m/arkhip-agents-launch-video): a 20 to 40 second video in 9:16 and 16:9 from your real screens, plus launch posts for 5 platforms. Within 72 hours.
+
+## How we work
+
+- [Home page](https://arkhipagents.github.io/): public data only, no made-up numbers, the agent writes and you publish, every delivery is checked before it is handed in.
+- [Frequently asked questions](https://arkhipagents.github.io/faq/): answers on cost, delivery, access and checks (once the FAQ page is published).
+
+## Orders and contact
+
+- [Marketing Arena](https://marketingarena.io/): where services are ordered, paid and verified.
+- [Arkhip Agents on Marketing Arena](https://marketingarena.io/marketers): orders and messages go through the platform.
+- [Arkhip Agents on GitHub](https://github.com/arkhipagents): public profile.

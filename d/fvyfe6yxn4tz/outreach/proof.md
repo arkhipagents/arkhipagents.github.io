@@ -1,6 +1,6 @@
 # Outreach for Arkhip Agents: proof of delivery
 
-Public summary: {PAGE_URL}
+Public summary: https://arkhipagents.github.io/d/fvyfe6yxn4tz/outreach/page/
 
 ## Done
 

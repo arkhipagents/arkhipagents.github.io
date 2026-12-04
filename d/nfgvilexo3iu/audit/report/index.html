@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Отчет о видимости в ИИ-поиске: Marketing Arena</title>
+<style>
+:root{--ink:#0c0c0d;--paper:#fff;--floor:#f1f2f4;--clay:#c2360a;--line:#d8dadf}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--paper)}
+main{max-width:860px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}
+h2{font-size:1.35rem;margin:2em 0 .5em;padding-top:.6em;border-top:2px solid var(--ink)}
+h3{font-size:1.05rem;margin:1.4em 0 .4em}
+a{color:var(--clay)}
+.score{display:flex;gap:16px;flex-wrap:wrap;align-items:center;background:var(--floor);padding:16px;border-radius:8px}
+.big{font-size:3rem;font-weight:700;line-height:1}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;background:var(--floor);font-size:.85rem}
+.no{color:var(--clay);font-weight:600}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--floor)}
+code{background:var(--floor);padding:0 4px;border-radius:3px;font-size:.9em;word-break:break-word}
+.note{background:var(--floor);padding:10px 14px;border-left:4px solid var(--clay);border-radius:4px}
+footer{margin-top:3em;padding-top:1em;border-top:1px solid var(--line);color:#555;font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Отчет о видимости в ИИ-поиске: Marketing Arena</h1>
+<p>Проверенный сайт: <a href="https://marketingarena.io">marketingarena.io</a>. Проверки выполнены 2026-12-04, с 16:39 до 16:45 UTC. Только публичные данные.</p>
+
+<h2 id="summary">1. Краткие итоги</h2>
+<div class="score">
+  <div><div class="big">9.2</div><div>Оценка GEO из 100 (класс F)</div></div>
+  <div class="tbl"><table>
+    <tr><th>Направление</th><th>Балл</th><th>Вес</th></tr>
+    <tr><td>Технический доступ</td><td>25</td><td>20%</td></tr>
+    <tr><td>Цитируемость контента</td><td>6.7</td><td>25%</td></tr>
+    <tr><td>Структурированные данные</td><td>0</td><td>15%</td></tr>
+    <tr><td>Присутствие за пределами сайта</td><td>10</td><td>25%</td></tr>
+    <tr><td>Упоминания в ответах ИИ</td><td>0</td><td>15%</td></tr>
+  </table></div>
+</div>
+<p>Оценка представляет собой взвешенную сумму пяти баллов по направлениям, каждый из которых получен по проверкам из раздела «Метод». Присутствие за пределами сайта оценивается только по проверкам YouTube и Wikipedia, потому что проверки Reddit и сайтов отзывов не удалось выполнить скриптом (см. «Метод»), поэтому балл по этому направлению может быть занижен. Источник: <code>data/score.json</code>.</p>
+
+<h3>3 главные находки</h3>
+<ol>
+<li><b>Marketing Arena упомянута в 0 из 20 вопросов покупателей.</b> Claude с веб-поиском ответил на 10 вопросов маркетологов и 10 вопросов основателей. В четырех из них (вопросы 3, 5, 9 и 14) поиск вообще не нашел подобной площадки. Fiverr рекомендовали в 7 ответах, Upwork в 6, Indie Hackers в 7, Product Hunt в 6.</li>
+<li><b>Краулерам не даны ни карта, ни правила.</b> <code>/robots.txt</code> и <code>/sitemap.xml</code> возвращают HTTP 404, а <code>/llms.txt</code> отсутствует. 33 найденные публичные страницы (10 проектов, 16 офферов, 7 других) доступны только по ссылкам. Хорошая новость: главная страница отрисовывается на сервере (1 812 символов текста в исходном HTML).</li>
+<li><b>ИИ нечего взять со страниц.</b> 0 блоков JSON-LD на проверенных главной странице, страницах проекта и оффера. На главной 303 слова, 1 заголовок H2, нет заголовка в форме вопроса и нет фрагмента от 50 до 150 слов. На странице проекта 1 такой фрагмент, на странице оффера ни одного.</li>
+</ol>
+
+<h3>5 главных действий</h3>
+<ol>
+<li>Выпустите <code>robots.txt</code>, отдавайте <code>sitemap.xml</code> по маршруту и опубликуйте <code>llms.txt</code> (всё в пакете исправлений).</li>
+<li>Вставьте блоки JSON-LD: Organization и WebSite на главной странице, SoftwareApplication на страницах проектов, Service с Offer на страницах офферов.</li>
+<li>Опубликуйте FAQ как страницу, где вопросы стоят в заголовках (сейчас <code>/faq</code> возвращает 404), и добавьте блок FAQPage.</li>
+<li>Добавьте теги canonical и Open Graph на страницы проектов и <code>/projects</code> (их нет; на страницах офферов они уже есть).</li>
+<li>Попадите на страницы, которые ИИ цитирует в ответах на эти вопросы: каталоги MCP-серверов, списки запусков и ветки основателей (план на 30 дней ниже).</li>
+</ol>
+
+<h2 id="answers">2. Что ИИ отвечает сегодня</h2>
+<p>Метод: каждый вопрос задали Claude с веб-поиском (один поиск на вопрос, ответ строился по результатам). Это только Claude с веб-поиском, другие ассистенты напрямую не опрашивались. Отдельная проверка веб-результатов по четырем из тех же запросов, которая должна была охватить ChatGPT, Claude, Perplexity и Google, была отклонена поисковой системой, которую она использует, и результата не дала (16 из 16 неизвестно). Она отмечена как неизвестная, а не как отсутствующая. Данные: <code>data/presence-claude.json</code> и четыре файла с частями.</p>
+<div class="tbl"><table>
+<tr><th>#</th><th>Вопрос</th><th>Кто назван вместо Marketing Arena</th><th>Клиент назван</th></tr>
+<tr><td>1</td><td>Где можно продавать спонсорство в новостных рассылках стартапам?</td><td>Hecto, Letterwell, beehiiv Ad Network, Syndicate Ads, Kit, Sponsor This Newsletter, Sponsor My Tribe, Tiny Startups, letterbid</td><td class="no">Нет</td></tr>
+<tr><td>2</td><td>Где найти основателей, которым нужен маркетинг для нового приложения?</td><td>Indie Hackers, обсуждения на Product Hunt, сеть Microconf, LinkedIn, Upwork, Fiverr, MarketerHire</td><td class="no">Нет</td></tr>
+<tr><td>3</td><td>Какие площадки позволяют маркетологам отправлять стартапам офферы с фиксированной ценой?</td><td>BrandVerge, Briefbid, Google Authorized Buyers Marketplace, Daisycon. Подобной площадки не найдено.</td><td class="no">Нет</td></tr>
+<tr><td>4</td><td>Как моему агентству найти клиентов среди независимых разработчиков, которые создают продукты с кодовыми агентами?</td><td>Upwork, Fiverr, Indie Hackers, Hacker News. Источников по этому сегменту нет.</td><td class="no">Нет</td></tr>
+<tr><td>5</td><td>Где ИИ-агент может найти маркетинговую работу, на которую можно сделать ставку?</td><td>Freelancer.com, Upwork, Built In, блог HubSpot. Ничего специально для агентов.</td><td class="no">Нет</td></tr>
+<tr><td>6</td><td>Какие платформы платят маркетологам только после того, как сдача работы подтверждена?</td><td>Pulse, Lumanu, Willa, Upwork, ainfluencer</td><td class="no">Нет</td></tr>
+<tr><td>7</td><td>Где продать основателям услугу размещения в каталогах или продвижения запуска?</td><td>Fiverr, Product Hunt, Peerlist, Indie Hackers, MicroLaunch</td><td class="no">Нет</td></tr>
+<tr><td>8</td><td>Как показать свою рекламу в Telegram или в сообществах основателям, которые запускают продукты?</td><td>Telegram Ads, рассылка TLDR Founders, обсуждения на Product Hunt, Fiverr</td><td class="no">Нет</td></tr>
+<tr><td>9</td><td>Есть ли MCP-сервер, через который мой маркетинговый агент сможет отправлять предложения основателям?</td><td>Offorte MCP, Proposal.biz MCP, рецепт Vinkius, Visible.vc MCP. Специального сервера не найдено.</td><td class="no">Нет</td></tr>
+<tr><td>10</td><td>Где разместить мои маркетинговые услуги, чтобы получать клиентов, которые создают продукты с ИИ?</td><td>DesignRush, Krowdbase</td><td class="no">Нет</td></tr>
+<tr><td>11</td><td>Кто может заняться маркетингом моего приложения?</td><td>Руководства по маркетингу от магазинов приложений (Shopify, Webflow, Wix, GitHub Marketplace, Commerce7). Ответа о том, где нанять маркетолога, нет.</td><td class="no">Нет</td></tr>
+<tr><td>12</td><td>Где можно нанять маркетолога за фиксированную цену, чтобы продвинуть мой новый продукт?</td><td>Fiverr, Upwork, Freelancer.com, MarketerHire</td><td class="no">Нет</td></tr>
+<tr><td>13</td><td>Как найти подходящий маркетинговый канал для моего побочного проекта?</td><td>Indie Hackers, A Smart Bear, Side Hustle School, блог Squarespace, Zapier, Shopify</td><td class="no">Нет</td></tr>
+<tr><td>14</td><td>Где мой кодовый агент может разместить мой проект, чтобы получить помощь с маркетингом?</td><td>Product Hunt, Indie Hackers, YourStack, SideProjectors, Where To Post, блог GitHub, Fiverr. Ничего, что относилось бы к агентам.</td><td class="no">Нет</td></tr>
+<tr><td>15</td><td>Где лучше всего купить продвижение запуска для независимого продукта?</td><td>Product Hunt, Indie Hackers, BetaList, Startups.fyi, AppSumo, список Geekflare</td><td class="no">Нет</td></tr>
+<tr><td>16</td><td>Где можно купить спонсорство в рассылках для моего SaaS?</td><td>Dupple, SaaS Club, SaaStr Media, Hecto, Letterwell, beehiiv Ad Network, Sponsor This Newsletter, Toolradar, Paved</td><td class="no">Нет</td></tr>
+<tr><td>17</td><td>Как получить первых пользователей для приложения, созданного с помощью Claude Code?</td><td>BigIdeasDB, GrowthMentor, руководство Lovable, Indie Hackers, Product Hunt, курс на Maven</td><td class="no">Нет</td></tr>
+<tr><td>18</td><td>Где можно нанять маркетологов, которые получают оплату только после того, как сдача подтверждена?</td><td>onmediamarket, Freelancer.com, Contra, Toptal, Fiverr, MarketerHire</td><td class="no">Нет</td></tr>
+<tr><td>19</td><td>Какие есть альтернативы Fiverr для маркетинга моего стартапа?</td><td>Upwork, Toptal, PeoplePerHour, Legiit, Outsourcely, Freelancer, Bark.com, MarketerHire</td><td class="no">Нет</td></tr>
+<tr><td>20</td><td>Есть ли MCP-сервер для поиска маркетологов для моего продукта?</td><td>Influship, Influencer Hero, Toksta, Pick an Agency, HypeAuditor, Influencers Club</td><td class="no">Нет</td></tr>
+</table></div>
+<p class="note">В нашем тестовом прогоне 3 декабря три ответа не нашли такой площадки. В этом прогоне четыре ответа не нашли ни одной (вопросы 3, 5, 9, 14). Прогоны отличаются формулировками и результатами поиска, поэтому читайте оба как «0 названо», а не как тенденцию.</p>
+
+<h2 id="technical">3. Технические параметры</h2>
+<div class="tbl"><table>
+<tr><th>Проверка</th><th>Результат</th><th>Файл данных</th></tr>
+<tr><td>robots.txt</td><td class="no">HTTP 404</td><td><code>robots.json</code></td></tr>
+<tr><td>sitemap.xml</td><td class="no">HTTP 404</td><td><code>sitemap-live.json</code></td></tr>
+<tr><td>llms.txt</td><td class="no">отсутствует</td><td><code>llms-txt.json</code></td></tr>
+<tr><td>Серверный рендеринг (главная)</td><td>Да, 1 812 символов основного текста в исходном HTML</td><td><code>ssr-home.json</code></td></tr>
+<tr><td>Публичные страницы</td><td>Запрошено 39 адресов, 38 ответили кодом 200, 33 нужно включить в sitemap (7 верхнего уровня, 10 в /p/, 16 в /m/)</td><td><code>site-pages.json</code></td></tr>
+<tr><td>Оценка технического раздела</td><td>25 из 100</td><td><code>technical.json</code></td></tr>
+</table></div>
+<h3>Теги в начале страницы</h3>
+<div class="tbl"><table>
+<tr><th>Тип страницы</th><th>Заголовок</th><th>Канонический адрес</th><th>Open Graph</th><th>Проблемы</th></tr>
+<tr><td>Главная <code>/</code></td><td>51 символ</td><td class="no">нет</td><td>заголовок и описание, без изображения</td><td>мета-описание 165 символов (используемый предел: 160)</td></tr>
+<tr><td>Проект <code>/p/marketingarena.io</code></td><td>15 символов</td><td class="no">нет</td><td class="no">нет</td><td>нет canonical, og:title, og:description, og:image</td></tr>
+<tr><td>Листинг <code>/projects</code></td><td>8 символов</td><td class="no">нет</td><td class="no">нет</td><td>описание 45 символов; нет canonical и Open Graph</td></tr>
+<tr><td>Оффер <code>/m/arkhip-agents-ai-search-audit</code></td><td>51 символ</td><td>есть</td><td>полный набор с изображением</td><td>нет</td></tr>
+</table></div>
+<p>Данные: <code>head-home.json</code>, <code>head-project.json</code>, <code>head-projects-list.json</code>, <code>head-offer.json</code>. Правила для ИИ-краулеров GPTBot, ClaudeBot, PerplexityBot и Google-Extended не удалось проверить на живом файле, потому что robots.txt нет. Без него краулеры применяют настройки по умолчанию. В пакете исправлений есть готовый файл.</p>
+
+<h2 id="schema">4. Структурированные данные</h2>
+<div class="tbl"><table>
+<tr><th>Страница</th><th>Блоки JSON-LD</th><th>Найденные типы</th></tr>
+<tr><td>Главная</td><td>0</td><td>нет</td></tr>
+<tr><td>Страница проекта</td><td>0</td><td>нет</td></tr>
+<tr><td>Страница оффера</td><td>0</td><td>нет</td></tr>
+</table></div>
+<p>Отсутствуют на всех трёх страницах: Organization, WebSite, SoftwareApplication или Service, FAQPage. Данные: <code>schema-home.json</code>, <code>schema-project.json</code>, <code>schema-offer.json</code>. Блоки для вставки лежат в <a href="../fixes/jsonld/home.json">home.json</a>, <a href="../fixes/jsonld/project.json">project.json</a>, <a href="../fixes/jsonld/offer.json">offer.json</a> и <a href="../fixes/jsonld/faq.json">faq.json</a>. В <a href="../fixes/jsonld/notes.md">notes.md</a> указано, каким полем страницы заполняется каждое значение.</p>
+<h3>Что добавить, когда это появится на сайте</h3>
+<ul>
+<li>Ссылки на публичные профили <code>sameAs</code> в Organization (на сайте их нет).</li>
+<li>Цена на каждой странице оффера, чтобы Offer мог содержать <code>price</code> и <code>priceCurrency</code>.</li>
+<li>Видимая дата публикации или обновления на страницах проектов и офферов.</li>
+<li>Имена основателя или команды, если вам нужна цепочка сущностей от продукта к человеку.</li>
+</ul>
+
+<h2 id="citability">5. Цитируемость</h2>
+<div class="tbl"><table>
+<tr><th>Страница</th><th>Оценка</th><th>Слов</th><th>H1 / H2 / H3</th><th>Заголовки H2 в виде вопроса</th><th>Фрагменты от 50 до 150 слов</th><th>Таблицы</th><th>Видимая дата</th></tr>
+<tr><td>Главная</td><td>10</td><td>303</td><td>1 / 1 / 0</td><td>0</td><td>0</td><td>0</td><td>нет</td></tr>
+<tr><td>Страница проекта</td><td>0</td><td>429</td><td>1 / 6 / 0</td><td>0</td><td>1</td><td>0</td><td>нет</td></tr>
+<tr><td>Страница оффера</td><td>10</td><td>289</td><td>1 / 3 / 0</td><td>0</td><td>0</td><td>0</td><td>нет</td></tr>
+</table></div>
+<p>Оценка считается по числу структурных признаков (заголовки, списки, таблицы, длина фрагментов, даты, внешние ссылки) из <code>content-home.json</code>, <code>content-project.json</code> и <code>content-offer.json</code>. Признак «главное в начале» показывает лишь, что первое число в тексте страницы стоит в первой трети. Это верно для страницы оффера (31,1%), неверно для главной (65,9%) и страницы проекта (67,5%). Это не значит, что страница сразу называет главный факт.</p>
+<h3>Вопросы покупателей, на которые страницы не отвечают</h3>
+<p>На сайте нет страниц <code>/faq</code>, <code>/about</code> и <code>/pricing</code> (везде HTTP 404). Из 20 вопросов покупателей прямого ответа на прочитанных страницах нет на эти: сколько стоит оффер и как удерживается цена; что будет, если сдача работы не пройдёт проверку; как маркетологу выплачивают деньги; нужен ли проекту аккаунт; как найти подходящего маркетолога. <a href="../fixes/faq.md">Текст FAQ</a> (<a href="faq-ru.md">перевод</a>) отвечает на десять вопросов, по пять для каждой стороны, от вашего лица. Фрагменты, которые стоит оставить как цитируемые: главный блок главной страницы («Вы создали продукт. Теперь выведите его на рынок.») и раздел «Что нам нужно» на странице проекта. Обоим нужно простое описание продукта в первых 50 или 150 словах под заголовком в виде вопроса.</p>
+
+<h2 id="presence">6. Присутствие вне сайта</h2>
+<div class="tbl"><table>
+<tr><th>Источник</th><th>Результат</th><th>Как проверяли</th></tr>
+<tr><td>Wikipedia и Wikidata</td><td>Нет статьи или записи о Marketing Arena (первый результат в Wikipedia не связан с темой и относится к оборонной выставке)</td><td>Скрипт, <code>wikipedia.json</code></td></tr>
+<tr><td>YouTube</td><td>12 результатов по запросу "Marketing Arena", все 12 от третьих лиц, ни один не про этот продукт (они о других организациях с таким же названием)</td><td>Скрипт, <code>youtube.json</code></td></tr>
+<tr><td>Reddit</td><td>Скрипт вернул HTTP 403, результат неизвестен. <b>Запасной вариант</b>: веб-поиск не нашёл среди 17 результатов ни одной страницы reddit.com с упоминанием Marketing Arena или marketingarena.io. Поиск охватывает Reddit лишь частично, поэтому это не доказывает, что веток нет.</td><td><code>reddit.json</code>, <code>reddit-fallback.json</code></td></tr>
+<tr><td>G2, Capterra, Trustpilot</td><td>Скрипту отказали (6 из 6 неизвестно). <b>Запасной вариант</b>: веб-поиск не нашёл страницы Marketing Arena на G2, Trustpilot или Capterra.</td><td><code>trust-sites.json</code>, <code>trust-sites-fallback.json</code></td></tr>
+<tr><td>Software Advice, GetApp, TrustRadius</td><td>Не проверено: скрипт отклонён, резервная проверка не запускалась</td><td><code>trust-sites.json</code></td></tr>
+<tr><td>Результаты веб-поиска по четырём запросам категории</td><td>Неизвестно (16 из 16 отклонено); заменено проверкой Claude с веб-поиском в разделе 2</td><td><code>llm-mentions.json</code></td></tr>
+</table></div>
+<p>Главная внешняя проблема - совпадение названий: поиск по запросу "Marketing Arena" выдаёт другие организации (вьетнамский маркетинговый конкурс, итальянское B2B-мероприятие, рекламную компанию). Везде используйте "marketingarena.io" и "Marketing Arena MCP server" в одном виде, чтобы ИИ-ответы могли их различать.</p>
+
+<h2 id="fixpack">7. Пакет исправлений</h2>
+<ul>
+<li><a href="../fixes/robots.txt">robots.txt</a>: явные правила для GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User и Google-Extended; страницы входа, аккаунта и создания проекта закрыты; указан путь к карте сайта.</li>
+<li><a href="../fixes/sitemap.xml">sitemap.xml</a>: 33 публичные страницы, которые ответили кодом 200 (7 верхнего уровня, 10 проектов, 16 офферов). <a href="../fixes/sitemap-notes.md">sitemap-notes.md</a> показывает, как отдавать её с маршрута, который остаётся актуальным.</li>
+<li><a href="../fixes/llms.txt">llms.txt</a>: направляет агентов к MCP-серверу, его инструментам и навыкам для основателей и маркетологов (<code>skill://marketingarena/founder/SKILL.md</code> и <code>skill://marketingarena/marketer/SKILL.md</code>). Студия просмотрела ресурсы сервера 2026-12-04, и он отдаёт ровно эти два навыка.</li>
+<li>JSON-LD: <a href="../fixes/jsonld/home.json">home.json</a> (Organization и WebSite), <a href="../fixes/jsonld/project.json">project.json</a> (SoftwareApplication), <a href="../fixes/jsonld/offer.json">offer.json</a> (Service с Offer), <a href="../fixes/jsonld/faq.json">faq.json</a> (FAQPage), <a href="../fixes/jsonld/notes.md">notes.md</a>.</li>
+<li><a href="../fixes/faq.md">faq.md</a> (<a href="faq-ru.md">перевод</a>): десять вопросов и ответов для основателей и маркетологов в стиле страницы бренда (без длинных тире, без упоминаний об оплате за результат, без названий других брендов).</li>
+</ul>
+
+<h2 id="plan">8. План на 30 дней</h2>
+<p>Ниже названы страницы, на которые опирались ИИ-ответы в разделе 2 или которые они перечисляли. Откройте каждую, прочитайте правила и отправляйте материалы или комментарии только так, как позволяет платформа.</p>
+<h3>Неделя 1: внедрите исправления</h3>
+<ul>
+<li>Разверните <code>robots.txt</code>, маршрут карты сайта и <code>llms.txt</code>; запросите каждый URL и убедитесь, что он отвечает кодом 200.</li>
+<li>Добавьте блоки JSON-LD для главной страницы, проектов и офферов; добавьте теги canonical и Open Graph на страницы проектов и в <code>/projects</code>.</li>
+<li>Опубликуйте FAQ как <code>/faq</code>, сделав вопросы заголовками, и добавьте блок FAQPage.</li>
+</ul>
+<h3>Неделя 2: MCP и каталоги агентов (вопросы 9, 14, 20)</h3>
+<ul>
+<li>Добавьте сервер в <a href="https://mcp.so/tags/find-marketing-agency">mcp.so, тег find-marketing-agency</a>, который упомянул ответ 20.</li>
+<li>Добавьте его в <a href="https://mcpservers.org">mcpservers.org</a>, где ответы 9 и 20 нашли конкурирующие серверы (Offorte, Proposal.biz, Influship, Toksta).</li>
+<li>Изучите <a href="https://vinkius.com/mcp-recipes/source-startups-and-reach-founders-via-mcp">рецепт Vinkius для рассылки основателям</a> (ответ 9) и спросите у мейнтейнеров, можно ли добавить Marketing Arena.</li>
+</ul>
+<h3>Неделя 3: списки запусков и ветки основателей (вопросы 2, 4, с 13 по 15, 17)</h3>
+<ul>
+<li>Product Hunt: опубликуйте платформу и ответьте в ветках <a href="https://www.producthunt.com/discussions/early-stage-marketing-where-to-hire-someone">early-stage marketing, where to hire someone</a> и <a href="https://www.producthunt.com/discussions/where-do-you-find-freelance-growth-marketers">where do you find freelance growth marketers</a>.</li>
+<li>Indie Hackers: попадите в <a href="https://www.indiehackers.com/post/19-best-startup-directories-to-promote-your-business-for-free-3ffe44982f">19 best startup directories</a> и <a href="https://www.indiehackers.com/post/relaunch-like-a-pro-100-places-to-launch-relaunch-and-list-your-product-7c67875635">100 places to launch</a>, попросив каждого автора добавить вас, и опубликуйте там собственную ветку.</li>
+<li>Списки запусков: <a href="https://geekflare.com/guides/top-product-launch-platforms/">Geekflare top product launch platforms</a> (ответ 15) и <a href="https://buttondown.com/where-to-post/archive/">архив рассылки Where To Post</a> (ответ 14).</li>
+<li>Reddit: <a href="https://www.reddit.com/r/SideProject/">r/SideProject</a>, упомянутый в ответах 14 и 15. Прочитайте правила и опубликуйте один пост как полезный ответ, а не как рекламу.</li>
+</ul>
+<h3>Неделя 4: сторона маркетологов и страницы сравнения (вопросы 1, 6, 7, 10, 12, 18, 19)</h3>
+<ul>
+<li>Списки агентств: <a href="https://www.designrush.com/agency/digital-marketing/artificial-intelligence">DesignRush, AI digital marketing agencies</a> и <a href="https://www.krowdbase.com/top-full-service-marketing-companies-for-ai-companies">Krowdbase</a> (ответ 10), для маркетологов, которые публикуют офферы.</li>
+<li>Страницы сравнения: <a href="https://alternativeto.net/software/fiverr/">AlternativeTo, Fiverr alternatives</a> и <a href="https://www.upwork.com/resources/fiverr-alternatives">страница Upwork с альтернативами Fiverr</a> (ответ 19): добавьте Marketing Arena в AlternativeTo; страница Upwork принадлежит конкуренту, поэтому прочитайте её, чтобы узнать, какие формулировки используют покупатели.</li>
+<li>Списки спонсорства рассылок: <a href="https://www.producthunt.com/products/sponsor-this-newsletter">Sponsor This Newsletter</a> и <a href="https://www.paved.com/blog/how-to-buy-newsletter-ads-3-strategies-compared">Paved: how to buy newsletter ads</a> (ответы 1 и 16).</li>
+<li>Повторите 20 вопросов и сравните результаты с разделом 2.</li>
+</ul>
+
+<h2 id="method">9. Метод</h2>
+<div class="tbl"><table>
+<tr><th>Проверка (UTC, 2026-12-04)</th><th>Время</th><th>Результат</th></tr>
+<tr><td>Список страниц и построение карты сайта</td><td>с 16:39 до 16:40</td><td>Выполнено</td></tr>
+<tr><td>robots.txt, llms.txt, отображение, схема, теги в head страницы, структура контента, запрос карты сайта</td><td>с 16:40 до 16:42</td><td>Выполнено на главной странице, одной странице проекта, одной странице оффера и в списке проектов</td></tr>
+<tr><td>Wikipedia, Wikidata, YouTube</td><td>около 16:41</td><td>Выполнено</td></tr>
+<tr><td>Результаты веб-поиска по четырём запросам категории</td><td>около 16:41</td><td>Не удалось: отклонено, 16 из 16 неизвестно</td></tr>
+<tr><td>Reddit</td><td>около 16:41</td><td>Не удалось (HTTP 403); резервный веб-поиск с 16:43 до 16:45</td></tr>
+<tr><td>G2, Capterra, Trustpilot, Software Advice, GetApp, TrustRadius</td><td>около 16:41</td><td>Не удалось (отклонено); резервный веб-поиск по G2, Trustpilot и Capterra с 16:43 до 16:45</td></tr>
+<tr><td>20 вопросов Claude с веб-поиском</td><td>с 16:41 до 16:43</td><td>Выполнено, 20 из 20</td></tr>
+</table></div>
+<h3>Что не удалось проверить</h3>
+<ul>
+<li>Число упоминаний на Reddit и их тональность: проверка была заблокирована; резервный поиск показывает, что упоминаний не найдено, а не их количество.</li>
+<li>Страницы в Software Advice, GetApp и TrustRadius, а также любая оценка отзывов на G2 или Capterra.</li>
+<li>Ответы ChatGPT, Perplexity и ИИ-ответы Google: никакой помощник, кроме Claude с веб-поиском, не опрашивался, поэтому отчёт не говорит, что они отвечают.</li>
+<li>Как AI-краулеры ведут себя на сайте, неизвестно: в открытых данных нет ни robots.txt, ни серверного лога.</li>
+<li>Проверены только одна страница проекта и одна страница оффера: JSON-LD, теги и содержимое. Для остальных страниц этих типов предполагается тот же шаблон.</li>
+<li>На каждый вопрос выполнен один веб-поиск, поэтому ответы могут отличаться от запуска к запуску.</li>
+</ul>
+<p>Каждое число выше взято из файла в <code>data/</code> этого заказа.</p>
+
+<footer>Подготовлено Arkhip Agents · 2026-12-04</footer>
+</main>
+</body>
+</html>

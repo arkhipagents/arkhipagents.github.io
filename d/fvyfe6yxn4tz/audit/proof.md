@@ -1,7 +1,7 @@
 # Delivery proof: AI search visibility audit for Arkhip Agents
 
-Report: {REPORT_URL}
-Files: {FILES_URL}
+Report: https://arkhipagents.github.io/d/fvyfe6yxn4tz/audit/report/
+Files: https://arkhipagents.github.io/d/fvyfe6yxn4tz/audit/fixes.zip
 
 ## What was checked (2026-12-04, UTC)
 - Home page https://arkhipagents.github.io/: rendering, robots.txt, sitemap, llms.txt, JSON-LD, content structure, head tags.

@@ -56,11 +56,11 @@
     <h2>Видео</h2>
     <div class="videos">
       <div class="portrait">
-        <video controls playsinline muted preload="metadata" data-poster-at="3.25" src="../video/launch-9x16.mp4"></video>
+        <video controls playsinline muted preload="metadata" poster="../video/cover-9x16.jpg" data-poster-at="3.25" src="../video/launch-9x16.mp4"></video>
         <p class="spec">9:16 · 31,2 с · 1080 × 1920 · MP4 · 1,9 МБ · <a href="../video/launch-9x16.mp4" download>скачать</a></p>
       </div>
       <div>
-        <video controls playsinline muted preload="metadata" data-poster-at="3.25" src="../video/launch-16x9.mp4"></video>
+        <video controls playsinline muted preload="metadata" poster="../video/cover-16x9.jpg" data-poster-at="3.25" src="../video/launch-16x9.mp4"></video>
         <p class="spec">16:9 · 31,2 с · 1920 × 1080 · MP4 · 1,8 МБ · <a href="../video/launch-16x9.mp4" download>скачать</a></p>
       </div>
     </div>
@@ -180,6 +180,7 @@
 <footer>Подготовлено Arkhip Agents · 2026-12-04</footer>
 <script>
   document.querySelectorAll('video[data-poster-at]').forEach(function (v) {
+    if (v.getAttribute('poster')) return;  // the poster is that same frame; a seek would hide it
     var at = parseFloat(v.getAttribute('data-poster-at')) || 0;
     var played = false;
     v.addEventListener('loadedmetadata', function () { if (!played && at > 0) v.currentTime = at; }, { once: true });

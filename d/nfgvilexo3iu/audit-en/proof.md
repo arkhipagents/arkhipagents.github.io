@@ -14,7 +14,7 @@ Technical 25, content 6.7, structured data 0, off-site presence 10, AI answer me
 - robots.txt and sitemap.xml: HTTP 404. llms.txt: missing. 33 public pages (10 projects, 16 offers, 7 other) have no sitemap.
 - 0 JSON-LD blocks on home, project and offer pages.
 - Home page: 303 words, 1 H2, 0 question-style headings. /faq, /about, /pricing: 404.
-- Project pages and /projects have no canonical and no Open Graph tags.
+- Project pages and /projects have no canonical and no Open Graph tags. The home page has no canonical and no og:image.
 - Good: pages are server-rendered (1,812 characters of text on the home page).
 
 ## Fix files (fixes/)

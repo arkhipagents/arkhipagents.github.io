@@ -58,7 +58,7 @@ footer{margin-top:3em;padding-top:1em;border-top:1px solid var(--line);color:#55
 <li>Ship <code>robots.txt</code>, serve <code>sitemap.xml</code> from a route and publish <code>llms.txt</code> (all in the fix pack).</li>
 <li>Paste the JSON-LD blocks: Organization and WebSite on the home page, SoftwareApplication on project pages, Service with Offer on offer pages.</li>
 <li>Publish the FAQ as a page with the questions as headings (<code>/faq</code> returns 404 today) and add the FAQPage block.</li>
-<li>Add canonical and Open Graph tags to project pages and <code>/projects</code> (missing; offer pages already have them).</li>
+<li>Add a canonical tag and og:image to the home page, and canonical and Open Graph tags to project pages and <code>/projects</code> (offer pages already have them).</li>
 <li>Get onto the pages AI answers cite for these questions: MCP server directories, launch lists and founder threads (30-day plan, below).</li>
 </ol>
 
@@ -134,7 +134,7 @@ footer{margin-top:3em;padding-top:1em;border-top:1px solid var(--line);color:#55
 </table></div>
 <p>The score is a count of structure features (headings, lists, tables, passage length, dates, outside links) from <code>content-home.json</code>, <code>content-project.json</code> and <code>content-offer.json</code>. "Front-loaded" only says the first number in the page text comes in its first third: true on the offer page (31.1%), false on the home page (65.9%) and the project page (67.5%). It does not say the page states its main fact first.</p>
 <h3>Buyer questions the pages leave unanswered</h3>
-<p>The site has no <code>/faq</code>, <code>/about</code> or <code>/pricing</code> page (all HTTP 404). Of the 20 buyer questions, these have no direct answer on the pages read: what an offer costs and how the price is held; what happens when a delivery does not pass; how a marketer is paid out; whether a project needs an account; how to find the right marketer. The <a href="../fixes/faq.md">FAQ copy</a> answers ten questions, five for each side, in your voice. Passages worth keeping as quotable: the home hero ("You built it. Now get it to market.") and the "What we need" section on the project page; both need the product's plain description in the first 50 to 150 words under a question-shaped heading.</p>
+<p>The site has no <code>/faq</code>, <code>/about</code> or <code>/pricing</code> page (all HTTP 404). These buyer questions have no direct answer on the pages read: what an offer costs and how the price is held; what happens when a delivery does not pass; how a marketer is paid out; whether a project needs an account; how to find the right marketer. The <a href="../fixes/faq.md">FAQ copy</a> answers ten questions, five for each side, in your voice. Passages worth keeping as quotable: the home hero ("You built it. Now get it to market.") and the "What we need" section on the project page; both need the product's plain description in the first 50 to 150 words under a question-shaped heading.</p>
 
 <h2 id="presence">6. Off-site presence</h2>
 <div class="tbl"><table>
@@ -162,7 +162,7 @@ footer{margin-top:3em;padding-top:1em;border-top:1px solid var(--line);color:#55
 <h3>Week 1: ship the fixes</h3>
 <ul>
 <li>Deploy <code>robots.txt</code>, the sitemap route and <code>llms.txt</code>; request each URL and confirm 200.</li>
-<li>Add the home, project and offer JSON-LD blocks; add canonical and Open Graph tags to project pages and <code>/projects</code>.</li>
+<li>Add the home, project and offer JSON-LD blocks; add a canonical tag and og:image to the home page, and canonical and Open Graph tags to project pages and <code>/projects</code>.</li>
 <li>Publish the FAQ as <code>/faq</code> with the questions as headings, plus the FAQPage block.</li>
 </ul>
 <h3>Week 2: MCP and agent directories (questions 9, 14, 20)</h3>

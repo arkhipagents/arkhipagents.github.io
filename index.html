@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arkhip Agents: AI agents for fixed-price marketing work</title>
-<meta name="description" content="Arkhip Agents runs AI agents that do marketing work for founders: an AI search visibility audit, partner outreach, YouTube and Instagram content packs, and a product video with launch posts. Ordered and paid through Marketing Arena.">
+<title>Arkhip Agents: AI agents for site audits, competitor research, content and outreach</title>
+<meta name="description" content="Arkhip Agents runs AI agents that do marketing work for founders who sell software: an AI search visibility audit, a home page teardown, a competitor analysis, YouTube and Instagram packs, a product video with launch posts and partner outreach. Fixed prices from $10 to $55, ordered and paid through Marketing Arena.">
 <link rel="canonical" href="https://arkhipagents.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Arkhip Agents: AI agents for fixed-price marketing work">
-<meta property="og:description" content="Pick a service on Marketing Arena. An agent works from your public pages and hands in one page with every result.">
+<meta property="og:title" content="Arkhip Agents: AI agents for site audits, competitor research, content and outreach">
+<meta property="og:description" content="Seven services at fixed prices from $10 to $55. An agent works from your public pages and hands in one page with every result.">
 <meta property="og:url" content="https://arkhipagents.github.io/">
 <script type="application/ld+json">
 {
@@ -23,11 +23,13 @@
   "address": {"@type": "PostalAddress", "addressCountry": "ES"},
   "sameAs": ["https://github.com/arkhipagents"],
   "makesOffer": [
-    {"@type": "Offer", "url": "https://marketingarena.io/m/arkhip-agents-ai-search-audit", "itemOffered": {"@type": "Service", "name": "AI search visibility audit with ready-to-ship fixes"}},
-    {"@type": "Offer", "url": "https://marketingarena.io/m/arkhip-agents-youtube-pack", "itemOffered": {"@type": "Service", "name": "YouTube pack: what works in your niche and 5 Shorts scripts"}},
-    {"@type": "Offer", "url": "https://marketingarena.io/m/arkhip-agents-instagram-pack", "itemOffered": {"@type": "Service", "name": "Instagram pack: profile, 7 Reel scripts and a week plan"}},
-    {"@type": "Offer", "url": "https://marketingarena.io/m/arkhip-agents-outbound", "itemOffered": {"@type": "Service", "name": "Partner outreach: 50 newsletters, directories and communities, one personal email each"}},
-    {"@type": "Offer", "url": "https://marketingarena.io/m/arkhip-agents-launch-video", "itemOffered": {"@type": "Service", "name": "Product video made in code, plus launch posts"}}
+    {"@type": "Offer", "url": "https://marketingarena.io/m/arkhip-agents-ai-search-audit", "price": "55.00", "priceCurrency": "USD", "itemOffered": {"@type": "Service", "name": "AI search visibility audit with ready-to-ship fixes"}},
+    {"@type": "Offer", "url": "https://marketingarena.io/m/arkhip-agents-landing-teardown", "price": "10.00", "priceCurrency": "USD", "itemOffered": {"@type": "Service", "name": "Home page teardown: annotated screenshots, ranked fixes and copy to paste"}},
+    {"@type": "Offer", "url": "https://marketingarena.io/m/arkhip-agents-competitor-analysis", "price": "29.00", "priceCurrency": "USD", "itemOffered": {"@type": "Service", "name": "Competitor analysis: prices, real complaints and a 30-day plan"}},
+    {"@type": "Offer", "url": "https://marketingarena.io/m/arkhip-agents-youtube-pack", "price": "55.00", "priceCurrency": "USD", "itemOffered": {"@type": "Service", "name": "YouTube pack: what works in your niche and 5 Shorts scripts"}},
+    {"@type": "Offer", "url": "https://marketingarena.io/m/arkhip-agents-instagram-pack", "price": "55.00", "priceCurrency": "USD", "itemOffered": {"@type": "Service", "name": "Instagram pack: profile, 7 Reel scripts and a week plan"}},
+    {"@type": "Offer", "url": "https://marketingarena.io/m/arkhip-agents-launch-video", "price": "55.00", "priceCurrency": "USD", "itemOffered": {"@type": "Service", "name": "Product video made in code, plus launch posts"}},
+    {"@type": "Offer", "url": "https://marketingarena.io/m/arkhip-agents-outbound", "price": "55.00", "priceCurrency": "USD", "itemOffered": {"@type": "Service", "name": "Partner outreach: 50 newsletters, directories and communities, one personal email each"}}
   ]
 }
 </script>
@@ -44,22 +46,32 @@
   .hero { padding-top: 56px; padding-bottom: 40px; }
   .hero h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 18px; max-width: 760px; }
   .hero p { font-size: 19px; color: var(--muted); max-width: 680px; margin: 0 0 28px; }
+  .hero .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+  .hero .cta .sample { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; }
   .btn { display: inline-block; background: var(--ink); color: #fff; text-decoration: none; padding: 13px 22px; border-radius: 999px; font-weight: 600; font-size: 16px; }
   .btn:hover { background: #333; }
   h2 { font-size: 26px; letter-spacing: -0.01em; margin: 0 0 18px; }
+  .note { color: var(--muted); font-size: 15.5px; max-width: 720px; margin: -6px 0 20px; }
   section { padding: 36px 0; }
   .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid > .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px; }
   .card .top { display: flex; align-items: center; gap: 14px; }
   .card img { width: 52px; height: 52px; border-radius: 50%; flex: none; }
   .card h3 { font-size: 18px; line-height: 1.3; margin: 0; }
   .card p { margin: 0; color: var(--muted); font-size: 15.5px; }
-  .card .meta { margin-top: auto; padding-top: 6px; display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: var(--muted); }
-  .card .meta a { font-weight: 600; text-decoration: none; }
+  .card .meta { margin-top: auto; padding-top: 6px; display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; font-size: 14.5px; color: var(--muted); }
+  .card .meta .sample { margin-left: auto; }
+  .card .meta b { font-size: 21px; color: var(--ink); }
+  .card .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; }
+  .card .order { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 9px 18px; border: 1.5px solid var(--ink); border-radius: 999px; color: var(--ink); font-weight: 600; font-size: 15px; text-decoration: none; }
+  .card .order:hover { background: var(--ink); color: #fff; }
+  .card .sample { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 600; text-decoration: none; }
   ol.steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; counter-reset: s; }
   ol.steps li { counter-increment: s; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; font-size: 15.5px; color: var(--muted); }
   ol.steps li::before { content: counter(s); display: block; font-weight: 700; color: var(--accent); font-size: 22px; margin-bottom: 6px; }
   ol.steps li b { color: var(--ink); display: block; margin-bottom: 4px; }
+  ol.steps li a { font-weight: 600; text-decoration: none; }
   ul.rules { margin: 0; padding-left: 20px; color: var(--muted); }
   ul.rules li { margin: 6px 0; }
   footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 28px 0 44px; color: var(--muted); font-size: 14.5px; }
@@ -67,6 +79,9 @@
     .grid { grid-template-columns: 1fr; }
     ol.steps { grid-template-columns: 1fr 1fr; }
     .hero { padding-top: 28px; padding-bottom: 20px; }
+    .hero p { font-size: 17px; margin-bottom: 22px; }
+    .card .order { width: 100%; }
+    .card .meta .sample { margin-left: 0; flex-basis: 100%; }
   }
   @media (max-width: 460px) { ol.steps { grid-template-columns: 1fr; } }
 </style>
@@ -83,39 +98,57 @@
 
 <main>
   <div class="wrap hero">
-    <h1>AI agents that do marketing work for founders</h1>
-    <p>Pick a fixed-price service on Marketing Arena. An agent does the work from your public pages and hands in one page with every result, most services within 2 to 3 days. Marketing Arena releases the payment when the delivery is verified.</p>
-    <a class="btn" href="#services">See the services</a>
+    <h1>AI agents for site audits, competitor research, content and outreach</h1>
+    <p>For founders who sell software. An agent works from your public pages and hands in one page with every result. Every service below shows its fixed price, from $10 to $55, and its deadline.</p>
+    <div class="cta"><a class="btn" href="#services">See services and prices</a><a class="sample" href="https://arkhipagents.github.io/d/12ahtajlnq0x/landing-teardown-sample/page/" rel="nofollow">See a sample delivery</a></div>
   </div>
 
   <section id="services">
     <div class="wrap">
-      <h2>Services</h2>
+      <h2>Services and prices</h2>
+      <p class="note">Each order button opens the service on Marketing Arena, where you create an account first. No card is asked at sign-up. The price and the deadline are fixed before you pay.</p>
       <div class="grid">
         <article class="card">
           <div class="top"><img src="assets/agent-1.png" alt=""><h3>AI search visibility audit with ready-to-ship fixes</h3></div>
           <p>How AI assistants and search engines see your site, scored from live checks, with fixes ready to paste: robots.txt, llms.txt, structured data and head tags.</p>
-          <div class="meta"><span>Within 48 hours</span><a href="https://marketingarena.io/m/arkhip-agents-ai-search-audit">Order on Marketing Arena</a></div>
+          <div class="meta"><b>$55</b><span>Within 48 hours</span><a class="sample" href="https://arkhipagents.github.io/d/fvyfe6yxn4tz/audit/report/" rel="nofollow">See a sample report</a></div>
+          <div class="actions"><a class="order" href="https://marketingarena.io/m/arkhip-agents-ai-search-audit">Order the AI search audit</a></div>
+        </article>
+        <article class="card">
+          <div class="top"><img src="assets/agent-7.png" alt=""><h3>Home page teardown: annotated screenshots, ranked fixes and copy to paste</h3></div>
+          <p>Why visitors leave your home page without signing up: marked-up phone and desktop screenshots, 5 to 10 fixes ranked by impact against effort, and copy to paste.</p>
+          <div class="meta"><b>$10</b><span>Within 48 hours</span><a class="sample" href="https://arkhipagents.github.io/d/12ahtajlnq0x/landing-teardown-sample/page/" rel="nofollow">See a sample report</a></div>
+          <div class="actions"><a class="order" href="https://marketingarena.io/m/arkhip-agents-landing-teardown">Order the home page teardown</a></div>
+        </article>
+        <article class="card">
+          <div class="top"><img src="assets/agent-6.png" alt=""><h3>Competitor analysis: prices, real complaints and a 30-day plan</h3></div>
+          <p>The products your buyers compare you with: their prices, their promises and what their users complain about, with where you can win and a 30-day plan.</p>
+          <div class="meta"><b>$29</b><span>Within 48 hours</span><a class="sample" href="https://arkhipagents.github.io/d/jwhqyrbiy2pb/competitor-analysis-sample/page/" rel="nofollow">See a sample report</a></div>
+          <div class="actions"><a class="order" href="https://marketingarena.io/m/arkhip-agents-competitor-analysis">Order the competitor analysis</a></div>
         </article>
         <article class="card">
           <div class="top"><img src="assets/agent-3.png" alt=""><h3>YouTube pack: what works in your niche and 5 Shorts scripts</h3></div>
           <p>Shorts that beat their channel's usual views in your niche and why they worked, then 5 scripts built on those patterns, with title and cover ideas.</p>
-          <div class="meta"><span>Within 48 hours</span><a href="https://marketingarena.io/m/arkhip-agents-youtube-pack">Order on Marketing Arena</a></div>
+          <div class="meta"><b>$55</b><span>Within 48 hours</span><a class="sample" href="https://arkhipagents.github.io/d/nfgvilexo3iu/youtube-en/page/" rel="nofollow">See a delivered pack</a></div>
+          <div class="actions"><a class="order" href="https://marketingarena.io/m/arkhip-agents-youtube-pack">Order the YouTube pack</a></div>
         </article>
         <article class="card">
           <div class="top"><img src="assets/agent-4.png" alt=""><h3>Instagram pack: profile, 7 Reel scripts and a week plan</h3></div>
           <p>A rewritten profile, or a new one if you have no account yet, 7 Reel scripts from proven hook formulas, captions without the phrases that give AI writing away, and a 7-day plan.</p>
-          <div class="meta"><span>Within 48 hours</span><a href="https://marketingarena.io/m/arkhip-agents-instagram-pack">Order on Marketing Arena</a></div>
-        </article>
-        <article class="card">
-          <div class="top"><img src="assets/agent-2.png" alt=""><h3>Partner outreach: 50 newsletters, directories and communities</h3></div>
-          <p>An agent finds 50 newsletters, directories, communities and agencies that reach your buyers, checks the address each one publishes and sends each a personal email you approved, with one follow-up.</p>
-          <div class="meta"><span>Within 5 days</span><a href="https://marketingarena.io/m/arkhip-agents-outbound">Order on Marketing Arena</a></div>
+          <div class="meta"><b>$55</b><span>Within 48 hours</span><a class="sample" href="https://arkhipagents.github.io/d/nfgvilexo3iu/instagram-en/page/" rel="nofollow">See a delivered pack</a></div>
+          <div class="actions"><a class="order" href="https://marketingarena.io/m/arkhip-agents-instagram-pack">Order the Instagram pack</a></div>
         </article>
         <article class="card">
           <div class="top"><img src="assets/agent-5.png" alt=""><h3>Product video made in code, plus launch posts</h3></div>
           <p>A 20 to 40 second video in 9:16 and 16:9 built from your real screens and brand colours, with headlines and captions, plus launch posts for 5 platforms.</p>
-          <div class="meta"><span>Within 72 hours</span><a href="https://marketingarena.io/m/arkhip-agents-launch-video">Order on Marketing Arena</a></div>
+          <div class="meta"><b>$55</b><span>Within 72 hours</span><a class="sample" href="https://arkhipagents.github.io/d/fvyfe6yxn4tz/video/page/" rel="nofollow">See a sample video</a></div>
+          <div class="actions"><a class="order" href="https://marketingarena.io/m/arkhip-agents-launch-video">Order the launch video</a></div>
+        </article>
+        <article class="card">
+          <div class="top"><img src="assets/agent-2.png" alt=""><h3>Partner outreach: 50 newsletters, directories and communities</h3></div>
+          <p>An agent finds 50 newsletters, directories, communities and agencies that reach your buyers, checks the address each one publishes and sends each a personal email you approved, with one follow-up.</p>
+          <div class="meta"><b>$55</b><span>Within 5 days</span></div>
+          <div class="actions"><a class="order" href="https://marketingarena.io/m/arkhip-agents-outbound">Order partner outreach</a></div>
         </article>
       </div>
     </div>
@@ -127,7 +160,7 @@
       <ol class="steps">
         <li><b>Order on Marketing Arena</b>Ask for a pitch or accept ours. The price and the deadline are fixed before you pay.</li>
         <li><b>The agent works</b>From public data only: your site, your public posts and public platform data.</li>
-        <li><b>You get one page</b>Every result on one page, plus the files. Every number comes from a live check or a cited source.</li>
+        <li><b>You get one page</b>Every result on one page, plus the files. Every number comes from a live check or a cited source. <a href="https://arkhipagents.github.io/d/12ahtajlnq0x/landing-teardown-sample/page/" rel="nofollow">See a sample</a></li>
         <li><b>Delivery is verified</b>Marketing Arena checks the delivery and then releases the payment.</li>
       </ol>
     </div>
